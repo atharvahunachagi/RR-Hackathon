@@ -1,0 +1,562 @@
+[
+  {
+    "player_id": 6819,
+    "player_name": "Yashasvi Jaiswal",
+    "matches_in_xi": 70,
+    "captain_matches": 10.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 5.0,
+    "impact_sub_out": 35.0,
+    "avg_batting_order": 1.0
+  },
+  {
+    "player_id": 6423,
+    "player_name": "Riyan Parag",
+    "matches_in_xi": 68,
+    "captain_matches": 110.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 10.0,
+    "impact_sub_out": 0.0,
+    "avg_batting_order": 4.6
+  },
+  {
+    "player_id": 3297,
+    "player_name": "Shimron Hetmyer",
+    "matches_in_xi": 63,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 10.0,
+    "impact_sub_out": 15.0,
+    "avg_batting_order": 5.6
+  },
+  {
+    "player_id": 7260,
+    "player_name": "Dhruv Jurel",
+    "matches_in_xi": 58,
+    "captain_matches": 0.0,
+    "wk_matches": 120.0,
+    "impact_sub_in": 10.0,
+    "impact_sub_out": 15.0,
+    "avg_batting_order": 5.0
+  },
+  {
+    "player_id": 2258,
+    "player_name": "Sanju Samson",
+    "matches_in_xi": 56,
+    "captain_matches": 212.0,
+    "wk_matches": 212.0,
+    "impact_sub_in": 4.0,
+    "impact_sub_out": 8.0,
+    "avg_batting_order": 3.1
+  },
+  {
+    "player_id": 1612,
+    "player_name": "Yuzvendra Chahal",
+    "matches_in_xi": 46,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 0.0,
+    "impact_sub_out": 39.0,
+    "avg_batting_order": 11.3
+  },
+  {
+    "player_id": 305,
+    "player_name": "Ravichandran Ashwin",
+    "matches_in_xi": 45,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 0.0,
+    "impact_sub_out": 3.0,
+    "avg_batting_order": 6.5
+  },
+  {
+    "player_id": 813,
+    "player_name": "Jos Buttler",
+    "matches_in_xi": 42,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 12.0,
+    "impact_sub_out": 6.0,
+    "avg_batting_order": 1.8
+  },
+  {
+    "player_id": 2320,
+    "player_name": "Trent Boult",
+    "matches_in_xi": 42,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 0.0,
+    "impact_sub_out": 0.0,
+    "avg_batting_order": 8.6
+  },
+  {
+    "player_id": 2411,
+    "player_name": "Sandeep Sharma",
+    "matches_in_xi": 39,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 0.0,
+    "impact_sub_out": 16.0,
+    "avg_batting_order": 10.6
+  },
+  {
+    "player_id": 6314,
+    "player_name": "Devdutt Padikkal",
+    "matches_in_xi": 28,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 6.0,
+    "impact_sub_out": 2.0,
+    "avg_batting_order": 3.4
+  },
+  {
+    "player_id": 3298,
+    "player_name": "Jofra Archer",
+    "matches_in_xi": 28,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 0.0,
+    "impact_sub_out": 0.0,
+    "avg_batting_order": 8.1
+  },
+  {
+    "player_id": 50284,
+    "player_name": "Vaibhav Sooryavanshi",
+    "matches_in_xi": 23,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 12.0,
+    "impact_sub_out": 2.0,
+    "avg_batting_order": 2.0
+  },
+  {
+    "player_id": 25139,
+    "player_name": "Shubham Dubey",
+    "matches_in_xi": 20,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 30.0,
+    "impact_sub_out": 9.0,
+    "avg_batting_order": 7.4
+  },
+  {
+    "player_id": 7312,
+    "player_name": "Nandre Burger",
+    "matches_in_xi": 19,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 9.0,
+    "impact_sub_out": 0.0,
+    "avg_batting_order": 10.2
+  },
+  {
+    "player_id": 8182,
+    "player_name": "Donovan Ferreira",
+    "matches_in_xi": 17,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 3.0,
+    "impact_sub_out": 6.0,
+    "avg_batting_order": 6.2
+  },
+  {
+    "player_id": 4489,
+    "player_name": "Prasidh Krishna",
+    "matches_in_xi": 17,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 0.0,
+    "impact_sub_out": 0.0,
+    "avg_batting_order": 9.8
+  },
+  {
+    "player_id": 6806,
+    "player_name": "Tushar Deshpande",
+    "matches_in_xi": 17,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 4.0,
+    "impact_sub_out": 0.0,
+    "avg_batting_order": 10.5
+  },
+  {
+    "player_id": 3653,
+    "player_name": "Avesh Khan",
+    "matches_in_xi": 16,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 0.0,
+    "impact_sub_out": 0.0,
+    "avg_batting_order": 9.7
+  },
+  {
+    "player_id": 152,
+    "player_name": "Ravindra Jadeja",
+    "matches_in_xi": 14,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 1.0,
+    "impact_sub_out": 0.0,
+    "avg_batting_order": 6.4
+  },
+  {
+    "player_id": 67036,
+    "player_name": "Brijesh Sharma",
+    "matches_in_xi": 13,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 0.0,
+    "impact_sub_out": 0.0,
+    "avg_batting_order": 11.0
+  },
+  {
+    "player_id": 7545,
+    "player_name": "Kuldeep Sen",
+    "matches_in_xi": 12,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 4.0,
+    "impact_sub_out": 8.0,
+    "avg_batting_order": 10.1
+  },
+  {
+    "player_id": 19316,
+    "player_name": "Maheesh Theekshana",
+    "matches_in_xi": 11,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 0.0,
+    "impact_sub_out": 1.0,
+    "avg_batting_order": 9.4
+  },
+  {
+    "player_id": 4246,
+    "player_name": "Nitish Rana",
+    "matches_in_xi": 11,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 0.0,
+    "impact_sub_out": 2.0,
+    "avg_batting_order": 3.6
+  },
+  {
+    "player_id": 4900,
+    "player_name": "Wanindu Hasaranga",
+    "matches_in_xi": 11,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 0.0,
+    "impact_sub_out": 0.0,
+    "avg_batting_order": 7.0
+  },
+  {
+    "player_id": 4986,
+    "player_name": "Rovman Powell",
+    "matches_in_xi": 10,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 0.0,
+    "impact_sub_out": 0.0,
+    "avg_batting_order": 6.7
+  },
+  {
+    "player_id": 7503,
+    "player_name": "Ravi Bishnoi",
+    "matches_in_xi": 9,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 3.0,
+    "impact_sub_out": 0.0,
+    "avg_batting_order": 10.8
+  },
+  {
+    "player_id": 2633,
+    "player_name": "Jason Holder",
+    "matches_in_xi": 8,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 0.0,
+    "impact_sub_out": 0.0,
+    "avg_batting_order": 8.0
+  },
+  {
+    "player_id": 4837,
+    "player_name": "Obed McCoy",
+    "matches_in_xi": 8,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 2.0,
+    "impact_sub_out": 0.0,
+    "avg_batting_order": 9.4
+  },
+  {
+    "player_id": 41503,
+    "player_name": "Yash Punja",
+    "matches_in_xi": 8,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 1.0,
+    "impact_sub_out": 3.0,
+    "avg_batting_order": 11.8
+  },
+  {
+    "player_id": 2436,
+    "player_name": "Dasun Shanaka",
+    "matches_in_xi": 7,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 1.0,
+    "impact_sub_out": 0.0,
+    "avg_batting_order": 6.9
+  },
+  {
+    "player_id": 2636,
+    "player_name": "Adam Zampa",
+    "matches_in_xi": 6,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 2.0,
+    "impact_sub_out": 0.0,
+    "avg_batting_order": 9.3
+  },
+  {
+    "player_id": 7240,
+    "player_name": "FazalHaq Farooqi",
+    "matches_in_xi": 5,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 0.0,
+    "impact_sub_out": 4.0,
+    "avg_batting_order": 11.8
+  },
+  {
+    "player_id": 8177,
+    "player_name": "Akash Madhwal",
+    "matches_in_xi": 4,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 0.0,
+    "impact_sub_out": 2.0,
+    "avg_batting_order": 11.3
+  },
+  {
+    "player_id": 6591,
+    "player_name": "KM Asif",
+    "matches_in_xi": 4,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 0.0,
+    "impact_sub_out": 0.0,
+    "avg_batting_order": 10.8
+  },
+  {
+    "player_id": 7574,
+    "player_name": "Kumar Kartikeya Singh",
+    "matches_in_xi": 4,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 3.0,
+    "impact_sub_out": 0.0,
+    "avg_batting_order": 10.8
+  },
+  {
+    "player_id": 4288,
+    "player_name": "Navdeep Saini",
+    "matches_in_xi": 4,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 3.0,
+    "impact_sub_out": 0.0,
+    "avg_batting_order": 9.5
+  },
+  {
+    "player_id": 3967,
+    "player_name": "Tom Kohler",
+    "matches_in_xi": 4,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 0.0,
+    "impact_sub_out": 0.0,
+    "avg_batting_order": 2.0
+  },
+  {
+    "player_id": 8580,
+    "player_name": "Yudhvir Singh",
+    "matches_in_xi": 4,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 0.0,
+    "impact_sub_out": 0.0,
+    "avg_batting_order": 10.3
+  },
+  {
+    "player_id": 2531,
+    "player_name": "Joe Root",
+    "matches_in_xi": 3,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 0.0,
+    "impact_sub_out": 0.0,
+    "avg_batting_order": 4.7
+  },
+  {
+    "player_id": 930,
+    "player_name": "Karun Nair",
+    "matches_in_xi": 3,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 0.0,
+    "impact_sub_out": 0.0,
+    "avg_batting_order": 5.3
+  },
+  {
+    "player_id": 43798,
+    "player_name": "Lhuan Pretorius",
+    "matches_in_xi": 3,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 2.0,
+    "impact_sub_out": 0.0,
+    "avg_batting_order": 6.7
+  },
+  {
+    "player_id": 2930,
+    "player_name": "Rassie van der Dussen",
+    "matches_in_xi": 3,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 0.0,
+    "impact_sub_out": 0.0,
+    "avg_batting_order": 5.3
+  },
+  {
+    "player_id": 4106,
+    "player_name": "Daryl Mitchell",
+    "matches_in_xi": 2,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 0.0,
+    "impact_sub_out": 0.0,
+    "avg_batting_order": 4.5
+  },
+  {
+    "player_id": 3323,
+    "player_name": "Jimmy Neesham",
+    "matches_in_xi": 2,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 0.0,
+    "impact_sub_out": 0.0,
+    "avg_batting_order": 7.0
+  },
+  {
+    "player_id": 1944,
+    "player_name": "Keshav Maharaj",
+    "matches_in_xi": 2,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 1.0,
+    "impact_sub_out": 0.0,
+    "avg_batting_order": 10.0
+  },
+  {
+    "player_id": 20693,
+    "player_name": "Kuldip Yadav",
+    "matches_in_xi": 2,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 2.0,
+    "impact_sub_out": 0.0,
+    "avg_batting_order": 11.0
+  },
+  {
+    "player_id": 26663,
+    "player_name": "Kwena Maphaka",
+    "matches_in_xi": 2,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 0.0,
+    "impact_sub_out": 0.0,
+    "avg_batting_order": 8.5
+  },
+  {
+    "player_id": 5034,
+    "player_name": "Murugan Ashwin",
+    "matches_in_xi": 2,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 1.0,
+    "impact_sub_out": 0.0,
+    "avg_batting_order": 10.0
+  },
+  {
+    "player_id": 7269,
+    "player_name": "Sushant Mishra",
+    "matches_in_xi": 2,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 1.0,
+    "impact_sub_out": 0.0,
+    "avg_batting_order": 10.0
+  },
+  {
+    "player_id": 20802,
+    "player_name": "Abdul Basith",
+    "matches_in_xi": 1,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 1.0,
+    "impact_sub_out": 0.0,
+    "avg_batting_order": 8.0
+  },
+  {
+    "player_id": 1487,
+    "player_name": "Adam Milne",
+    "matches_in_xi": 1,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 0.0,
+    "impact_sub_out": 0.0,
+    "avg_batting_order": 10.0
+  },
+  {
+    "player_id": 35071,
+    "player_name": "Kunal Rathore",
+    "matches_in_xi": 1,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 0.0,
+    "impact_sub_out": 0.0,
+    "avg_batting_order": 3.0
+  },
+  {
+    "player_id": 820,
+    "player_name": "Nathan Coulter Nile",
+    "matches_in_xi": 1,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 0.0,
+    "impact_sub_out": 0.0,
+    "avg_batting_order": 7.0
+  },
+  {
+    "player_id": 60700,
+    "player_name": "Ravi Singh",
+    "matches_in_xi": 1,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 0.0,
+    "impact_sub_out": 0.0,
+    "avg_batting_order": 6.0
+  },
+  {
+    "player_id": 6486,
+    "player_name": "Tanush Kotian",
+    "matches_in_xi": 1,
+    "captain_matches": 0.0,
+    "wk_matches": 0.0,
+    "impact_sub_in": 0.0,
+    "impact_sub_out": 0.0,
+    "avg_batting_order": 2.0
+  }
+]

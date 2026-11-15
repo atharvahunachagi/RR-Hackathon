@@ -1,0 +1,78 @@
+table,column,type,null_count,null_percentage,unique_values,description
+competitions,comp_id,BIGINT,0,0.0,141,Unique identifier for the competition or bilateral series.
+competitions,comp_name,VARCHAR,0,0.0,141,Official tournament or series name.
+competitions,match_format,VARCHAR,0,0.0,2,"Format of cricket ('T20' for franchise/domestic league, 'T20I' for international fixtures)."
+competitions,season,VARCHAR,0,0.0,8,"Year/season label as officially designated (e.g., '2022', '2022/23', '2026')."
+teams,comp_id,BIGINT,0,0.0,141,Unique identifier for the competition or bilateral series.
+teams,team_id,BIGINT,0,0.0,38,Unique identifier for a cricket team/franchise.
+teams,team_name,VARCHAR,0,0.0,38,"Official franchise or national team name (e.g., 'Rajasthan Royals', 'India')."
+matches,match_id,BIGINT,0,0.0,883,Unique identifier for the match.
+matches,comp_id,BIGINT,0,0.0,138,Unique identifier for the competition or bilateral series.
+matches,match_number,BIGINT,0,0.0,75,Match number within the tournament or bilateral series.
+matches,match_date,DATE,0,0.0,686,Scheduled date of the fixture (YYYY-MM-DD).
+matches,stage,VARCHAR,0,0.0,7,"Tournament phase ('League', 'Playoffs', 'Final', etc.)."
+matches,venue_id,BIGINT,0,0.0,98,Unique identifier for the host cricket ground.
+matches,venue_country,VARCHAR,0,0.0,17,Country where the match took place.
+matches,home_team_id,BIGINT,0,0.0,36,Team ID designated as the home team.
+matches,home_team,VARCHAR,0,0.0,36,Team name designated as the home team.
+matches,away_team_id,BIGINT,0,0.0,36,Team ID designated as the away team.
+matches,away_team,VARCHAR,0,0.0,36,Team name designated as the away team.
+matches,home_team_captain_id,BIGINT,44,4.98,89,Player ID of the home team captain.
+matches,away_team_captain_id,BIGINT,45,5.1,98,Player ID of the away team captain.
+matches,toss_win_team_id,BIGINT,15,1.7,37,Team ID that won the pre-match coin toss.
+matches,toss_opted,VARCHAR,15,1.7,2,Decision made by toss winner ('bat' or 'bowl').
+matches,man_of_the_match,BIGINT,0,0.0,293,Player ID awarded Player of the Match.
+matches,first_inn_revised_overs,BIGINT,858,97.17,13,Revised overs allocated to 1st innings if shortened by weather/stoppage.
+matches,second_inn_revised_overs,BIGINT,858,97.17,12,Revised overs allocated to 2nd innings if shortened by weather/stoppage.
+matches,revised_target,BIGINT,860,97.4,23,DLS / adjusted run target set for the team batting second.
+matches,knock_out,BIGINT,0,0.0,2,Boolean indicator (1/0) indicating whether the match is a knockout / playoff game.
+matches,win_team_id,BIGINT,41,4.64,36,Team ID of the winning team (NULL if match abandoned / no result).
+matches,result,VARCHAR,0,0.0,670,"Official match outcome summary string (e.g., 'Rajasthan Royals Won by 15 runs')."
+playing_eleven,match_id,BIGINT,0,0.0,880,Unique identifier for the match.
+playing_eleven,team_id,BIGINT,0,0.0,38,Unique identifier for a cricket team/franchise.
+playing_eleven,player_id,BIGINT,0,0.0,1082,Unique identifier for a player.
+playing_eleven,batting_order,BIGINT,8678,30.58,13,Designated batting lineup position (1 through 11).
+playing_eleven,is_played,BOOLEAN,0,0.0,2,Boolean flag indicating if the player actually participated on the field (True) or was an unused squad substitute (False).
+playing_eleven,is_captain,BOOLEAN,8667,30.54,2,Boolean flag indicating team captaincy for the fixture.
+playing_eleven,is_wk,BOOLEAN,8667,30.54,2,Boolean flag indicating designated wicketkeeper.
+playing_eleven,is_impact,BIGINT,0,0.0,2,Integer flag (1/0) indicating an Impact Player substituted IN to play.
+playing_eleven,is_impact_off,BIGINT,0,0.0,2,Integer flag (1/0) indicating a player substituted OUT via the Impact Player rule.
+competition_team_player_mapping,comp_id,BIGINT,0,0.0,140,Unique identifier for the competition or bilateral series.
+competition_team_player_mapping,comp_name,VARCHAR,0,0.0,140,Official tournament or series name.
+competition_team_player_mapping,team_id,BIGINT,0,0.0,38,Unique identifier for a cricket team/franchise.
+competition_team_player_mapping,team_name,VARCHAR,0,0.0,38,"Official franchise or national team name (e.g., 'Rajasthan Royals', 'India')."
+competition_team_player_mapping,player_id,BIGINT,0,0.0,1217,Unique identifier for a player.
+competition_team_player_mapping,player_name,VARCHAR,0,0.0,1210,Official player name as recorded in registry.
+ball_by_ball,match_id,BIGINT,0,0.0,867,Unique identifier for the match.
+ball_by_ball,innings,BIGINT,0,0.0,4,"Innings index (1: 1st innings, 2: 2nd innings / chase, 3 & 4: Super Over)."
+ball_by_ball,overid,BIGINT,0,0.0,20,Over number (1-indexed: Over 1 to Over 20).
+ball_by_ball,over_ball_num,BIGINT,0,0.0,13,"Delivery sequence within the over (1 to 11, including re-bowled deliveries)."
+ball_by_ball,innings_ball_num,BIGINT,0,0.0,136,Chronological delivery sequence number within the innings (1 to 136).
+ball_by_ball,batting_team_id,BIGINT,0,0.0,38,Team ID of the team currently batting.
+ball_by_ball,bowling_team_id,BIGINT,0,0.0,38,Team ID of the team currently bowling / fielding.
+ball_by_ball,striker_id,BIGINT,0,0.0,888,Player ID of the batter facing the delivery.
+ball_by_ball,striker_name,VARCHAR,0,0.0,885,Name of the batter facing the delivery.
+ball_by_ball,non_striker_id,BIGINT,0,0.0,867,Player ID of the batter at the non-striker's end.
+ball_by_ball,non_striker_name,VARCHAR,0,0.0,864,Name of the batter at the non-striker's end.
+ball_by_ball,bowler_id,BIGINT,0,0.0,647,Player ID of the bowler delivering the ball.
+ball_by_ball,bowler_name,VARCHAR,0,0.0,646,Name of the bowler delivering the ball.
+ball_by_ball,batting_type,VARCHAR,0,0.0,2,Batting stance / hand ('RHB' or 'LHB').
+ball_by_ball,bowling_type,VARCHAR,0,0.0,12,"Bowling classification (e.g., 'Right-arm fast-medium', 'Leg break')."
+ball_by_ball,batting_order,BIGINT,0,0.0,13,Designated batting lineup position (1 through 11).
+ball_by_ball,runs,BIGINT,0,0.0,7,"Runs scored directly off the bat by the striker (0, 1, 2, 3, 4, 6)."
+ball_by_ball,is_four,BOOLEAN,0,0.0,2,Boolean indicator whether delivery resulted in a 4 off the bat.
+ball_by_ball,is_six,BOOLEAN,0,0.0,2,Boolean indicator whether delivery resulted in a 6 off the bat.
+ball_by_ball,is_wicket,BOOLEAN,0,0.0,2,Boolean indicator whether a dismissal occurred on this delivery.
+ball_by_ball,dismissal_type_id,BIGINT,190118,94.59,8,Numeric classification code for dismissal.
+ball_by_ball,dismissal_type,VARCHAR,190118,94.59,9,"Official dismissal descriptor (Caught, Bowled, LBW, RunOut, Stump, Hit Wicket, Retire Out, Obstructing the field)."
+ball_by_ball,dismissed_player_id,BIGINT,190107,94.58,814,Player ID of the dismissed batter.
+ball_by_ball,extras_type,VARCHAR,189167,94.11,7,"Type of extras ('wide', 'Overstep', 'other', 'legbyes', 'byes', 'Penalty', or 'None')."
+ball_by_ball,extras1_runs,BIGINT,0,0.0,6,"Primary extra run component (e.g. 1 run wide penalty, 1 run no-ball penalty, bye runs)."
+ball_by_ball,extras_2_runs,BIGINT,0,0.0,3,Secondary extra run component (e.g. byes/leg-byes conceded off a no-ball).
+ball_by_ball,pace_or_spin,VARCHAR,0,0.0,2,High-level bowling family ('Pace' or 'Spin').
+ball_by_ball,bowl_speed,DOUBLE,0,0.0,1033,Recorded delivery speed in km/h (0.0 if not captured).
+ball_by_ball,stroke,VARCHAR,6158,3.06,31,"Batting stroke played (e.g., 'Cover Drive', 'Pull shot', 'Flick', 'Slog', 'None')."
+ball_by_ball,delivery_style,VARCHAR,391,0.19,35,"Bowler delivery variation (e.g., 'Out Swing', 'Yorker', 'Beamer', 'Slower ball', 'None')."
+ball_by_ball,over_or_around,VARCHAR,407,0.2,2,Bowler bowling angle ('Over' or 'Around' the wicket).
+ball_by_ball,on_or_off,VARCHAR,0,0.0,2,Wicket zone orientation ('On-side' or 'Off-side').
+ball_by_ball,delivery_ist_time,TIMESTAMP,0,0.0,200826,Indian Standard Time timestamp of delivery capture.

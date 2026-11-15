@@ -1,0 +1,8 @@
+Dataset,Filename,File Size (MB),Format,Rows,Columns,SHA-256
+competitions,competitions.csv,0.01 MB,ASCII/UTF-8 Text (Plain CSV),141,4,507ceb7189f972d4e4f299ddcfc97f3c3247af1913f6291106f161fa8353fd9b
+teams,teams.csv,0.01 MB,ASCII/UTF-8 Text (Plain CSV),353,3,a65e5922a9b3bf49247b24fc9471782e700efb31f8dcc5042923238b87c50a5d
+matches,matches.csv,0.12 MB,ASCII/UTF-8 Text (Plain CSV),883,22,bb100ab84b8b9a15160c1f2315cf675210131a30e779ec5079fd5403dcf56eef
+playing_eleven,playing_eleven.csv,0.92 MB,ASCII/UTF-8 Text (Plain CSV),"28,381",9,7517c73722a28d5d61c808ccf0cbed315a8780586d02e946eb9a7f5daf011c27
+competition_team_player_mapping,competition_team_player_mapping.csv,0.44 MB,ASCII/UTF-8 Text (Plain CSV),"6,413",6,1ded4e42a933618572d6e2c3a521c3257eb1844fab4456d567d77cbb2d3bbb12
+ball_by_ball,ball_by_ball.csv,39.17 MB,ASCII/UTF-8 Text (Plain CSV),"200,999",33,01e2b4379edfbab6a6e456d304cb3c70f554cb312ef93d9588f3f32a82cb396e
+problem_statement,Round 1 Problem Statement _ SupeRR Selector Season 2.docx.pdf,0.24 MB,Binary (255044462d312e340a25d3ebe9e10a31),N/A,N/A,8f7965c616d4a64b779e770a6b2c17dde6a2d6ccbf7de12a58b04db792162489

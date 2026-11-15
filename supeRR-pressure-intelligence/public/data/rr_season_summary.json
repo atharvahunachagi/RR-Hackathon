@@ -1,0 +1,47 @@
+[
+  {
+    "season": "2022",
+    "total_scheduled": 17,
+    "abandoned": 0.0,
+    "played": 17.0,
+    "wins": 10.0,
+    "losses": 7.0,
+    "win_percentage": 58.8
+  },
+  {
+    "season": "2023",
+    "total_scheduled": 14,
+    "abandoned": 0.0,
+    "played": 14.0,
+    "wins": 7.0,
+    "losses": 7.0,
+    "win_percentage": 50.0
+  },
+  {
+    "season": "2024",
+    "total_scheduled": 16,
+    "abandoned": 1.0,
+    "played": 15.0,
+    "wins": 9.0,
+    "losses": 6.0,
+    "win_percentage": 60.0
+  },
+  {
+    "season": "2025",
+    "total_scheduled": 14,
+    "abandoned": 0.0,
+    "played": 14.0,
+    "wins": 4.0,
+    "losses": 10.0,
+    "win_percentage": 28.6
+  },
+  {
+    "season": "2026",
+    "total_scheduled": 16,
+    "abandoned": 0.0,
+    "played": 16.0,
+    "wins": 9.0,
+    "losses": 7.0,
+    "win_percentage": 56.3
+  }
+]
