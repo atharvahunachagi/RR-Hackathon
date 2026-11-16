@@ -1,0 +1,46 @@
+{
+  "pipeline_name": "SupeRR Pressure Intelligence \u2014 Phase 3 & 4 Bayesian Engine",
+  "generated_at": "2026-11-16T21:12:10.104237",
+  "temporal_development_boundary": "2022-2024 (Seasons: 2022, 2022/23, 2023, 2023/24, 2024)",
+  "temporal_evaluation_boundary": "2025-2026 (Seasons: 2024/25, 2025, 2026)",
+  "total_deliveries_analyzed": 200999,
+  "legal_deliveries_modeled": 192444,
+  "leverage_thresholds_dev_frozen": {
+    "p50_moderate_pressure": 0.01235,
+    "p67_elevated_pressure": 0.0176,
+    "p75_high_pressure": 0.02105,
+    "p90_critical_pressure": 0.03276,
+    "p95_extreme_crisis": 0.04367
+  },
+  "bayesian_methodology": "Normal-Normal Conjugate Empirical-Bayes Shrinkage with 500-draw Match-Cluster Bootstrap",
+  "evidence_inclusion_criteria": {
+    "minimum_pressure_deliveries": 50,
+    "minimum_pressure_matches": 8,
+    "minimum_confidence_tier": "Moderate Confidence"
+  },
+  "primary_model_justification": "Highest forward out-of-sample Spearman correlation (Batting: +0.389, Bowling: +0.372) and robust credible interval bounds",
+  "top_10_batters_summary": [
+    "Abhishek Sharma",
+    "Heinrich Klaasen",
+    "Vaibhav Sooryavanshi",
+    "Suryakumar Yadav",
+    "Mitchell Marsh",
+    "Finn Allen",
+    "Mohammad Nawaz",
+    "Priyansh Arya",
+    "Shivam Dube",
+    "Tim David"
+  ],
+  "top_10_bowlers_summary": [
+    "Sunil Narine",
+    "Axar Patel",
+    "Haider Ali",
+    "Mustafizur Rahman",
+    "Varun Chakravarthy",
+    "Ravichandran Ashwin",
+    "Blessing Muzarabani",
+    "Yuzvendra Chahal",
+    "Prince Yadav",
+    "George Dockrell"
+  ]
+}

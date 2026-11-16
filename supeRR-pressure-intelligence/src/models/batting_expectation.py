@@ -125,9 +125,10 @@ class BattingExpectationModel:
         y_runs = df_dev["batter_runs"].values.astype(float)
         runs_oof = np.zeros(len(df_dev))
         xgb_runs = XGBRegressor(
-            n_estimators=400, max_depth=5, learning_rate=0.05,
+            n_estimators=250, max_depth=5, learning_rate=0.05,
             subsample=0.8, colsample_bytree=0.8,
             min_child_weight=10, reg_alpha=0.1,
+            tree_method="hist",
             random_state=RANDOM_SEED, n_jobs=-1, verbosity=0
         )
         for fold, (tr_idx, va_idx) in enumerate(gkf.split(X_dev, y_runs, groups_dev)):
@@ -143,10 +144,11 @@ class BattingExpectationModel:
         y_bnd = df_dev["is_boundary"].values
         bnd_oof = np.zeros(len(df_dev))
         xgb_bnd = XGBClassifier(
-            n_estimators=400, max_depth=5, learning_rate=0.05,
+            n_estimators=250, max_depth=5, learning_rate=0.05,
             subsample=0.8, colsample_bytree=0.8,
             min_child_weight=10, scale_pos_weight=float((y_bnd == 0).sum()) / float((y_bnd == 1).sum()),
-            random_state=RANDOM_SEED, n_jobs=-1, verbosity=0, use_label_encoder=False,
+            tree_method="hist",
+            random_state=RANDOM_SEED, n_jobs=-1, verbosity=0,
             eval_metric="logloss"
         )
         for fold, (tr_idx, va_idx) in enumerate(gkf.split(X_dev, y_bnd, groups_dev)):
@@ -161,10 +163,11 @@ class BattingExpectationModel:
         y_dism = df_dev["is_dismissed"].values
         dism_oof = np.zeros(len(df_dev))
         xgb_dism = XGBClassifier(
-            n_estimators=400, max_depth=5, learning_rate=0.05,
+            n_estimators=250, max_depth=5, learning_rate=0.05,
             subsample=0.8, colsample_bytree=0.8,
             min_child_weight=10, scale_pos_weight=float((y_dism == 0).sum()) / float((y_dism == 1).sum()),
-            random_state=RANDOM_SEED, n_jobs=-1, verbosity=0, use_label_encoder=False,
+            tree_method="hist",
+            random_state=RANDOM_SEED, n_jobs=-1, verbosity=0,
             eval_metric="logloss"
         )
         for fold, (tr_idx, va_idx) in enumerate(gkf.split(X_dev, y_dism, groups_dev)):

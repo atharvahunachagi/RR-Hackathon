@@ -85,7 +85,7 @@ class BowlingExpectationModel:
 
         # Bowling targets
         # bowler_runs_conceded already excludes byes/leg-byes (from Phase 1 accounting)
-        df["is_dot"] = ((df["batter_runs"] == 0) & (df["extras_type"].isin(["None", ""]))).astype(int)
+        df["is_dot"] = (df["bowler_runs_conceded"] == 0).astype(int)
         # is_bowler_wicket already set in accounting (excludes run-outs)
         df["bowler_wicket"] = df["is_bowler_wicket"].fillna(0).astype(int)
 
@@ -111,8 +111,9 @@ class BowlingExpectationModel:
         y_runs = df_dev["bowler_runs_conceded"].values.astype(float)
         runs_oof = np.zeros(len(df_dev))
         xgb_runs = XGBRegressor(
-            n_estimators=400, max_depth=5, learning_rate=0.05,
+            n_estimators=250, max_depth=5, learning_rate=0.05,
             subsample=0.8, colsample_bytree=0.8, min_child_weight=10,
+            tree_method="hist",
             random_state=RANDOM_SEED, n_jobs=-1, verbosity=0
         )
         for _, (tr, va) in enumerate(gkf.split(X_dev, y_runs, groups_dev)):
@@ -127,9 +128,10 @@ class BowlingExpectationModel:
         y_dot = df_dev["is_dot"].values
         dot_oof = np.zeros(len(df_dev))
         xgb_dot = XGBClassifier(
-            n_estimators=400, max_depth=5, learning_rate=0.05,
+            n_estimators=250, max_depth=5, learning_rate=0.05,
             subsample=0.8, colsample_bytree=0.8, min_child_weight=10,
-            random_state=RANDOM_SEED, n_jobs=-1, verbosity=0, use_label_encoder=False,
+            tree_method="hist",
+            random_state=RANDOM_SEED, n_jobs=-1, verbosity=0,
             eval_metric="logloss"
         )
         for _, (tr, va) in enumerate(gkf.split(X_dev, y_dot, groups_dev)):
@@ -145,10 +147,11 @@ class BowlingExpectationModel:
         wkt_oof = np.zeros(len(df_dev))
         pos_w = float((y_wkt == 0).sum()) / max(1.0, float((y_wkt == 1).sum()))
         xgb_wkt = XGBClassifier(
-            n_estimators=400, max_depth=5, learning_rate=0.05,
+            n_estimators=250, max_depth=5, learning_rate=0.05,
             subsample=0.8, colsample_bytree=0.8, min_child_weight=10,
             scale_pos_weight=pos_w,
-            random_state=RANDOM_SEED, n_jobs=-1, verbosity=0, use_label_encoder=False,
+            tree_method="hist",
+            random_state=RANDOM_SEED, n_jobs=-1, verbosity=0,
             eval_metric="logloss"
         )
         for _, (tr, va) in enumerate(gkf.split(X_dev, y_wkt, groups_dev)):

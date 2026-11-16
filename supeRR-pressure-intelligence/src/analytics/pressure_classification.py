@@ -103,18 +103,11 @@ class PressureClassificationEngine:
         df["is_top_25_pressure"] = (el >= p75).astype(int)
         df["is_top_10_pressure"] = (el >= p90).astype(int)
 
-        # Leverage percentile rank — computed within each data split to prevent leakage
-        pct_rank = np.zeros(len(df))
-        pct_rank[dev_mask.values] = (
-            rankdata(el_dev, method="average") / n_dev * 100.0
-        )
-        test_mask = ~dev_mask
-        el_test = df.loc[test_mask, "expected_leverage"].values
-        if len(el_test) > 0:
-            pct_rank[test_mask.values] = (
-                rankdata(el_test, method="average") / len(el_test) * 100.0
-            )
-        df["leverage_percentile"] = np.round(pct_rank, 2)
+        # Leverage percentile rank — evaluated against frozen dev empirical CDF
+        # Monotonically non-decreasing and strictly isolated from test period distribution
+        sorted_dev_el = np.sort(el_dev)
+        pct_rank = np.searchsorted(sorted_dev_el, el, side="right") / float(n_dev) * 100.0
+        df["leverage_percentile"] = np.round(np.clip(pct_rank, 0.0, 100.0), 2)
 
         # Match importance weight (knockouts get 1.25x weight)
         df["match_importance_weight"] = np.where(df["is_knockout"] == 1, 1.25, 1.0)

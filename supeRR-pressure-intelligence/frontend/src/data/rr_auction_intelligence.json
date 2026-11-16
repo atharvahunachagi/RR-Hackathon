@@ -1,0 +1,2347 @@
+{
+  "rr_weakness_profile": {
+    "team_name": "Rajasthan Royals",
+    "matches_analyzed": 76,
+    "batting_by_phase": {
+      "Powerplay": {
+        "runs": 4451,
+        "balls": 2736,
+        "wickets": 98,
+        "rate": 9.76
+      },
+      "Middle": {
+        "runs": 5765,
+        "balls": 4025,
+        "wickets": 191,
+        "rate": 8.59
+      },
+      "Death": {
+        "runs": 3472,
+        "balls": 1956,
+        "wickets": 163,
+        "rate": 10.65
+      }
+    },
+    "bowling_by_phase": {
+      "Powerplay": {
+        "runs": 3848,
+        "balls": 2736,
+        "wickets": 114,
+        "rate": 8.44
+      },
+      "Middle": {
+        "runs": 5972,
+        "balls": 4073,
+        "wickets": 169,
+        "rate": 8.8
+      },
+      "Death": {
+        "runs": 3710,
+        "balls": 2080,
+        "wickets": 145,
+        "rate": 10.7
+      }
+    },
+    "identified_squad_gaps": [
+      {
+        "gap_id": "DEATH_BOWLING_LEAKAGE",
+        "phase": "Death (Overs 16-20)",
+        "role_needed": "Pace-bowling death specialist",
+        "severity": "CRITICAL",
+        "stat_evidence": "RR death bowling economy is 10.7 RPO, conceding over 10.7 runs/over under high leverage.",
+        "tactical_requirement": "Need a specialist with >= 30% yorker execution and sub-9.0 economy in the death phase."
+      },
+      {
+        "gap_id": "MIDDLE_OVERS_SPIN_CHOKE",
+        "phase": "Middle (Overs 7-15)",
+        "role_needed": "Wicket-taking / Squeeze spinner",
+        "severity": "HIGH",
+        "stat_evidence": "Middle-overs bowling economy is 8.8 RPO with only 169 wickets across 4,073 balls.",
+        "tactical_requirement": "Need a mystery spinner or attacking leg-spinner to create breakthroughs between overs 7 and 15."
+      },
+      {
+        "gap_id": "DEATH_FINISHING_ACCELERATION",
+        "phase": "Death (Overs 16-20)",
+        "role_needed": "Power hitter / finisher",
+        "severity": "HIGH",
+        "stat_evidence": "While batting run rate is 10.65 RPO, RR lost 163 wickets in the death phase (1 wicket every 12 balls).",
+        "tactical_requirement": "Requires a reliable boundary-hitter under chase pressure who minimizes high-leverage dot balls."
+      },
+      {
+        "gap_id": "MIDDLE_ORDER_COLLAPSE_STABILISER",
+        "phase": "Middle (Overs 7-15)",
+        "role_needed": "Middle-order stabiliser",
+        "severity": "MODERATE",
+        "stat_evidence": "Middle overs strike rate of 8.59 RPO slows momentum when early wickets fall.",
+        "tactical_requirement": "Requires an anchor capable of absorbing crisis pressure before accelerating."
+      }
+    ]
+  },
+  "recruitment_recommendations": {
+    "Power hitter / finisher": [
+      {
+        "player_id": 6281,
+        "player_name": "Abhishek Sharma",
+        "role": "Batter",
+        "category": "Power hitter / finisher",
+        "rrpfs_score": 78.4,
+        "posterior_mean": 0.9031,
+        "credible_interval_90": [
+          0.802,
+          1.0857
+        ],
+        "p_top10": 0.842,
+        "clutch_delta": -0.3479,
+        "pressure_balls": 631,
+        "pressure_matches": 86,
+        "reliability_score": 93.5,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Chase Finisher",
+        "pressure_classification": "Pressure Stabiliser",
+        "recruitment_rationale": "High pressure reliability (93.5) with proven execution in high-leverage moments for Power hitter / finisher.",
+        "risks_and_uncertainty": "Credible interval span: 0.284; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 4260,
+        "player_name": "Heinrich Klaasen",
+        "role": "Batter",
+        "category": "Power hitter / finisher",
+        "rrpfs_score": 71.3,
+        "posterior_mean": 0.8641,
+        "credible_interval_90": [
+          0.7971,
+          0.9977
+        ],
+        "p_top10": 0.54,
+        "clutch_delta": -0.0461,
+        "pressure_balls": 331,
+        "pressure_matches": 44,
+        "reliability_score": 96.4,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Chase Finisher",
+        "pressure_classification": "Pressure Improver",
+        "recruitment_rationale": "High pressure reliability (96.4) with proven execution in high-leverage moments for Power hitter / finisher.",
+        "risks_and_uncertainty": "Credible interval span: 0.201; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 1699,
+        "player_name": "Suryakumar Yadav",
+        "role": "Batter",
+        "category": "Power hitter / finisher",
+        "rrpfs_score": 70.8,
+        "posterior_mean": 0.8625,
+        "credible_interval_90": [
+          0.8012,
+          0.9827
+        ],
+        "p_top10": 0.592,
+        "clutch_delta": -0.1816,
+        "pressure_balls": 692,
+        "pressure_matches": 96,
+        "reliability_score": 94.2,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Chase Finisher",
+        "pressure_classification": "Pressure Stabiliser",
+        "recruitment_rationale": "High pressure reliability (94.2) with proven execution in high-leverage moments for Power hitter / finisher.",
+        "risks_and_uncertainty": "Credible interval span: 0.181; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 818,
+        "player_name": "Mitchell Marsh",
+        "role": "Batter",
+        "category": "Power hitter / finisher",
+        "rrpfs_score": 70.5,
+        "posterior_mean": 0.8613,
+        "credible_interval_90": [
+          0.7928,
+          0.9881
+        ],
+        "p_top10": 0.574,
+        "clutch_delta": -0.1151,
+        "pressure_balls": 467,
+        "pressure_matches": 64,
+        "reliability_score": 93.8,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Chase Finisher",
+        "pressure_classification": "Pressure Stabiliser",
+        "recruitment_rationale": "High pressure reliability (93.8) with proven execution in high-leverage moments for Power hitter / finisher.",
+        "risks_and_uncertainty": "Credible interval span: 0.195; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 2490,
+        "player_name": "Mohammad Nawaz",
+        "role": "Batter",
+        "category": "Power hitter / finisher",
+        "rrpfs_score": 69.3,
+        "posterior_mean": 0.8576,
+        "credible_interval_90": [
+          0.7886,
+          1.0093
+        ],
+        "p_top10": 0.33,
+        "clutch_delta": 0.2513,
+        "pressure_balls": 151,
+        "pressure_matches": 28,
+        "reliability_score": 94.3,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Chase Finisher",
+        "pressure_classification": "Pressure Improver",
+        "recruitment_rationale": "High pressure reliability (94.3) with proven execution in high-leverage moments for Power hitter / finisher.",
+        "risks_and_uncertainty": "Credible interval span: 0.221; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 4847,
+        "player_name": "Finn Allen",
+        "role": "Batter",
+        "category": "Power hitter / finisher",
+        "rrpfs_score": 67.8,
+        "posterior_mean": 0.8604,
+        "credible_interval_90": [
+          0.7929,
+          0.9861
+        ],
+        "p_top10": 0.344,
+        "clutch_delta": -0.1888,
+        "pressure_balls": 240,
+        "pressure_matches": 38,
+        "reliability_score": 93.7,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Chase Finisher",
+        "pressure_classification": "Pressure Improver",
+        "recruitment_rationale": "High pressure reliability (93.7) with proven execution in high-leverage moments for Power hitter / finisher.",
+        "risks_and_uncertainty": "Credible interval span: 0.193; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 4755,
+        "player_name": "Shivam Dube",
+        "role": "Batter",
+        "category": "Power hitter / finisher",
+        "rrpfs_score": 67.7,
+        "posterior_mean": 0.8527,
+        "credible_interval_90": [
+          0.7904,
+          0.9808
+        ],
+        "p_top10": 0.37,
+        "clutch_delta": 0.0199,
+        "pressure_balls": 426,
+        "pressure_matches": 70,
+        "reliability_score": 94.0,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Chase Finisher",
+        "pressure_classification": "Pressure Improver",
+        "recruitment_rationale": "High pressure reliability (94.0) with proven execution in high-leverage moments for Power hitter / finisher.",
+        "risks_and_uncertainty": "Credible interval span: 0.19; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 7901,
+        "player_name": "Parvez Emon",
+        "role": "Batter",
+        "category": "Power hitter / finisher",
+        "rrpfs_score": 66.2,
+        "posterior_mean": 0.8485,
+        "credible_interval_90": [
+          0.7906,
+          0.9587
+        ],
+        "p_top10": 0.238,
+        "clutch_delta": 0.0767,
+        "pressure_balls": 186,
+        "pressure_matches": 25,
+        "reliability_score": 94.4,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Chase Finisher",
+        "pressure_classification": "Pressure Improver",
+        "recruitment_rationale": "High pressure reliability (94.4) with proven execution in high-leverage moments for Power hitter / finisher.",
+        "risks_and_uncertainty": "Credible interval span: 0.168; confidence tier: High Confidence."
+      }
+    ],
+    "Middle-order stabiliser": [
+      {
+        "player_id": 6281,
+        "player_name": "Abhishek Sharma",
+        "role": "Batter",
+        "category": "Middle-order stabiliser",
+        "rrpfs_score": 84.4,
+        "posterior_mean": 0.9031,
+        "credible_interval_90": [
+          0.802,
+          1.0857
+        ],
+        "p_top10": 0.842,
+        "clutch_delta": -0.3479,
+        "pressure_balls": 631,
+        "pressure_matches": 86,
+        "reliability_score": 93.5,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Chase Finisher",
+        "pressure_classification": "Pressure Stabiliser",
+        "recruitment_rationale": "High pressure reliability (93.5) with proven execution in high-leverage moments for Middle-order stabiliser.",
+        "risks_and_uncertainty": "Credible interval span: 0.284; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 4260,
+        "player_name": "Heinrich Klaasen",
+        "role": "Batter",
+        "category": "Middle-order stabiliser",
+        "rrpfs_score": 77.3,
+        "posterior_mean": 0.8641,
+        "credible_interval_90": [
+          0.7971,
+          0.9977
+        ],
+        "p_top10": 0.54,
+        "clutch_delta": -0.0461,
+        "pressure_balls": 331,
+        "pressure_matches": 44,
+        "reliability_score": 96.4,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Chase Finisher",
+        "pressure_classification": "Pressure Improver",
+        "recruitment_rationale": "High pressure reliability (96.4) with proven execution in high-leverage moments for Middle-order stabiliser.",
+        "risks_and_uncertainty": "Credible interval span: 0.201; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 1699,
+        "player_name": "Suryakumar Yadav",
+        "role": "Batter",
+        "category": "Middle-order stabiliser",
+        "rrpfs_score": 76.8,
+        "posterior_mean": 0.8625,
+        "credible_interval_90": [
+          0.8012,
+          0.9827
+        ],
+        "p_top10": 0.592,
+        "clutch_delta": -0.1816,
+        "pressure_balls": 692,
+        "pressure_matches": 96,
+        "reliability_score": 94.2,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Chase Finisher",
+        "pressure_classification": "Pressure Stabiliser",
+        "recruitment_rationale": "High pressure reliability (94.2) with proven execution in high-leverage moments for Middle-order stabiliser.",
+        "risks_and_uncertainty": "Credible interval span: 0.181; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 818,
+        "player_name": "Mitchell Marsh",
+        "role": "Batter",
+        "category": "Middle-order stabiliser",
+        "rrpfs_score": 76.5,
+        "posterior_mean": 0.8613,
+        "credible_interval_90": [
+          0.7928,
+          0.9881
+        ],
+        "p_top10": 0.574,
+        "clutch_delta": -0.1151,
+        "pressure_balls": 467,
+        "pressure_matches": 64,
+        "reliability_score": 93.8,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Chase Finisher",
+        "pressure_classification": "Pressure Stabiliser",
+        "recruitment_rationale": "High pressure reliability (93.8) with proven execution in high-leverage moments for Middle-order stabiliser.",
+        "risks_and_uncertainty": "Credible interval span: 0.195; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 2490,
+        "player_name": "Mohammad Nawaz",
+        "role": "Batter",
+        "category": "Middle-order stabiliser",
+        "rrpfs_score": 74.6,
+        "posterior_mean": 0.8576,
+        "credible_interval_90": [
+          0.7886,
+          1.0093
+        ],
+        "p_top10": 0.33,
+        "clutch_delta": 0.2513,
+        "pressure_balls": 151,
+        "pressure_matches": 28,
+        "reliability_score": 94.3,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Chase Finisher",
+        "pressure_classification": "Pressure Improver",
+        "recruitment_rationale": "High pressure reliability (94.3) with proven execution in high-leverage moments for Middle-order stabiliser.",
+        "risks_and_uncertainty": "Credible interval span: 0.221; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 4847,
+        "player_name": "Finn Allen",
+        "role": "Batter",
+        "category": "Middle-order stabiliser",
+        "rrpfs_score": 73.8,
+        "posterior_mean": 0.8604,
+        "credible_interval_90": [
+          0.7929,
+          0.9861
+        ],
+        "p_top10": 0.344,
+        "clutch_delta": -0.1888,
+        "pressure_balls": 240,
+        "pressure_matches": 38,
+        "reliability_score": 93.7,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Chase Finisher",
+        "pressure_classification": "Pressure Improver",
+        "recruitment_rationale": "High pressure reliability (93.7) with proven execution in high-leverage moments for Middle-order stabiliser.",
+        "risks_and_uncertainty": "Credible interval span: 0.193; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 4755,
+        "player_name": "Shivam Dube",
+        "role": "Batter",
+        "category": "Middle-order stabiliser",
+        "rrpfs_score": 73.6,
+        "posterior_mean": 0.8527,
+        "credible_interval_90": [
+          0.7904,
+          0.9808
+        ],
+        "p_top10": 0.37,
+        "clutch_delta": 0.0199,
+        "pressure_balls": 426,
+        "pressure_matches": 70,
+        "reliability_score": 94.0,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Chase Finisher",
+        "pressure_classification": "Pressure Improver",
+        "recruitment_rationale": "High pressure reliability (94.0) with proven execution in high-leverage moments for Middle-order stabiliser.",
+        "risks_and_uncertainty": "Credible interval span: 0.19; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 7216,
+        "player_name": "Prabhsimran Singh",
+        "role": "Batter",
+        "category": "Middle-order stabiliser",
+        "rrpfs_score": 72.0,
+        "posterior_mean": 0.8461,
+        "credible_interval_90": [
+          0.7891,
+          0.9551
+        ],
+        "p_top10": 0.262,
+        "clutch_delta": -0.0298,
+        "pressure_balls": 297,
+        "pressure_matches": 47,
+        "reliability_score": 96.2,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Chase Finisher",
+        "pressure_classification": "Pressure Improver",
+        "recruitment_rationale": "High pressure reliability (96.2) with proven execution in high-leverage moments for Middle-order stabiliser.",
+        "risks_and_uncertainty": "Credible interval span: 0.166; confidence tier: High Confidence."
+      }
+    ],
+    "Reliable top-order batter": [
+      {
+        "player_id": 6281,
+        "player_name": "Abhishek Sharma",
+        "role": "Batter",
+        "category": "Reliable top-order batter",
+        "rrpfs_score": 80.2,
+        "posterior_mean": 0.9031,
+        "credible_interval_90": [
+          0.802,
+          1.0857
+        ],
+        "p_top10": 0.842,
+        "clutch_delta": -0.3479,
+        "pressure_balls": 631,
+        "pressure_matches": 86,
+        "reliability_score": 93.5,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Chase Finisher",
+        "pressure_classification": "Pressure Stabiliser",
+        "recruitment_rationale": "High pressure reliability (93.5) with proven execution in high-leverage moments for Reliable top-order batter.",
+        "risks_and_uncertainty": "Credible interval span: 0.284; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 4260,
+        "player_name": "Heinrich Klaasen",
+        "role": "Batter",
+        "category": "Reliable top-order batter",
+        "rrpfs_score": 73.3,
+        "posterior_mean": 0.8641,
+        "credible_interval_90": [
+          0.7971,
+          0.9977
+        ],
+        "p_top10": 0.54,
+        "clutch_delta": -0.0461,
+        "pressure_balls": 331,
+        "pressure_matches": 44,
+        "reliability_score": 96.4,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Chase Finisher",
+        "pressure_classification": "Pressure Improver",
+        "recruitment_rationale": "High pressure reliability (96.4) with proven execution in high-leverage moments for Reliable top-order batter.",
+        "risks_and_uncertainty": "Credible interval span: 0.201; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 1699,
+        "player_name": "Suryakumar Yadav",
+        "role": "Batter",
+        "category": "Reliable top-order batter",
+        "rrpfs_score": 72.6,
+        "posterior_mean": 0.8625,
+        "credible_interval_90": [
+          0.8012,
+          0.9827
+        ],
+        "p_top10": 0.592,
+        "clutch_delta": -0.1816,
+        "pressure_balls": 692,
+        "pressure_matches": 96,
+        "reliability_score": 94.2,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Chase Finisher",
+        "pressure_classification": "Pressure Stabiliser",
+        "recruitment_rationale": "High pressure reliability (94.2) with proven execution in high-leverage moments for Reliable top-order batter.",
+        "risks_and_uncertainty": "Credible interval span: 0.181; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 818,
+        "player_name": "Mitchell Marsh",
+        "role": "Batter",
+        "category": "Reliable top-order batter",
+        "rrpfs_score": 72.3,
+        "posterior_mean": 0.8613,
+        "credible_interval_90": [
+          0.7928,
+          0.9881
+        ],
+        "p_top10": 0.574,
+        "clutch_delta": -0.1151,
+        "pressure_balls": 467,
+        "pressure_matches": 64,
+        "reliability_score": 93.8,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Chase Finisher",
+        "pressure_classification": "Pressure Stabiliser",
+        "recruitment_rationale": "High pressure reliability (93.8) with proven execution in high-leverage moments for Reliable top-order batter.",
+        "risks_and_uncertainty": "Credible interval span: 0.195; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 2490,
+        "player_name": "Mohammad Nawaz",
+        "role": "Batter",
+        "category": "Reliable top-order batter",
+        "rrpfs_score": 70.5,
+        "posterior_mean": 0.8576,
+        "credible_interval_90": [
+          0.7886,
+          1.0093
+        ],
+        "p_top10": 0.33,
+        "clutch_delta": 0.2513,
+        "pressure_balls": 151,
+        "pressure_matches": 28,
+        "reliability_score": 94.3,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Chase Finisher",
+        "pressure_classification": "Pressure Improver",
+        "recruitment_rationale": "High pressure reliability (94.3) with proven execution in high-leverage moments for Reliable top-order batter.",
+        "risks_and_uncertainty": "Credible interval span: 0.221; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 4847,
+        "player_name": "Finn Allen",
+        "role": "Batter",
+        "category": "Reliable top-order batter",
+        "rrpfs_score": 69.7,
+        "posterior_mean": 0.8604,
+        "credible_interval_90": [
+          0.7929,
+          0.9861
+        ],
+        "p_top10": 0.344,
+        "clutch_delta": -0.1888,
+        "pressure_balls": 240,
+        "pressure_matches": 38,
+        "reliability_score": 93.7,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Chase Finisher",
+        "pressure_classification": "Pressure Improver",
+        "recruitment_rationale": "High pressure reliability (93.7) with proven execution in high-leverage moments for Reliable top-order batter.",
+        "risks_and_uncertainty": "Credible interval span: 0.193; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 4755,
+        "player_name": "Shivam Dube",
+        "role": "Batter",
+        "category": "Reliable top-order batter",
+        "rrpfs_score": 69.5,
+        "posterior_mean": 0.8527,
+        "credible_interval_90": [
+          0.7904,
+          0.9808
+        ],
+        "p_top10": 0.37,
+        "clutch_delta": 0.0199,
+        "pressure_balls": 426,
+        "pressure_matches": 70,
+        "reliability_score": 94.0,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Chase Finisher",
+        "pressure_classification": "Pressure Improver",
+        "recruitment_rationale": "High pressure reliability (94.0) with proven execution in high-leverage moments for Reliable top-order batter.",
+        "risks_and_uncertainty": "Credible interval span: 0.19; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 7216,
+        "player_name": "Prabhsimran Singh",
+        "role": "Batter",
+        "category": "Reliable top-order batter",
+        "rrpfs_score": 68.0,
+        "posterior_mean": 0.8461,
+        "credible_interval_90": [
+          0.7891,
+          0.9551
+        ],
+        "p_top10": 0.262,
+        "clutch_delta": -0.0298,
+        "pressure_balls": 297,
+        "pressure_matches": 47,
+        "reliability_score": 96.2,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Chase Finisher",
+        "pressure_classification": "Pressure Improver",
+        "recruitment_rationale": "High pressure reliability (96.2) with proven execution in high-leverage moments for Reliable top-order batter.",
+        "risks_and_uncertainty": "Credible interval span: 0.166; confidence tier: High Confidence."
+      }
+    ],
+    "Indian uncapped prospect": [
+      {
+        "player_id": 6281,
+        "player_name": "Abhishek Sharma",
+        "role": "Batter",
+        "category": "Indian uncapped prospect",
+        "rrpfs_score": 74.4,
+        "posterior_mean": 0.9031,
+        "credible_interval_90": [
+          0.802,
+          1.0857
+        ],
+        "p_top10": 0.842,
+        "clutch_delta": -0.3479,
+        "pressure_balls": 631,
+        "pressure_matches": 86,
+        "reliability_score": 93.5,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Chase Finisher",
+        "pressure_classification": "Pressure Stabiliser",
+        "recruitment_rationale": "High pressure reliability (93.5) with proven execution in high-leverage moments for Indian uncapped prospect.",
+        "risks_and_uncertainty": "Credible interval span: 0.284; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 4260,
+        "player_name": "Heinrich Klaasen",
+        "role": "Batter",
+        "category": "Indian uncapped prospect",
+        "rrpfs_score": 67.3,
+        "posterior_mean": 0.8641,
+        "credible_interval_90": [
+          0.7971,
+          0.9977
+        ],
+        "p_top10": 0.54,
+        "clutch_delta": -0.0461,
+        "pressure_balls": 331,
+        "pressure_matches": 44,
+        "reliability_score": 96.4,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Chase Finisher",
+        "pressure_classification": "Pressure Improver",
+        "recruitment_rationale": "High pressure reliability (96.4) with proven execution in high-leverage moments for Indian uncapped prospect.",
+        "risks_and_uncertainty": "Credible interval span: 0.201; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 1699,
+        "player_name": "Suryakumar Yadav",
+        "role": "Batter",
+        "category": "Indian uncapped prospect",
+        "rrpfs_score": 66.8,
+        "posterior_mean": 0.8625,
+        "credible_interval_90": [
+          0.8012,
+          0.9827
+        ],
+        "p_top10": 0.592,
+        "clutch_delta": -0.1816,
+        "pressure_balls": 692,
+        "pressure_matches": 96,
+        "reliability_score": 94.2,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Chase Finisher",
+        "pressure_classification": "Pressure Stabiliser",
+        "recruitment_rationale": "High pressure reliability (94.2) with proven execution in high-leverage moments for Indian uncapped prospect.",
+        "risks_and_uncertainty": "Credible interval span: 0.181; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 818,
+        "player_name": "Mitchell Marsh",
+        "role": "Batter",
+        "category": "Indian uncapped prospect",
+        "rrpfs_score": 66.5,
+        "posterior_mean": 0.8613,
+        "credible_interval_90": [
+          0.7928,
+          0.9881
+        ],
+        "p_top10": 0.574,
+        "clutch_delta": -0.1151,
+        "pressure_balls": 467,
+        "pressure_matches": 64,
+        "reliability_score": 93.8,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Chase Finisher",
+        "pressure_classification": "Pressure Stabiliser",
+        "recruitment_rationale": "High pressure reliability (93.8) with proven execution in high-leverage moments for Indian uncapped prospect.",
+        "risks_and_uncertainty": "Credible interval span: 0.195; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 50284,
+        "player_name": "Vaibhav Sooryavanshi",
+        "role": "Batter",
+        "category": "Indian uncapped prospect",
+        "rrpfs_score": 64.6,
+        "posterior_mean": 0.8636,
+        "credible_interval_90": [
+          0.7895,
+          1.039
+        ],
+        "p_top10": 0.264,
+        "clutch_delta": -0.9385,
+        "pressure_balls": 114,
+        "pressure_matches": 22,
+        "reliability_score": 85.5,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Chase Finisher",
+        "pressure_classification": "Pressure Stabiliser",
+        "recruitment_rationale": "High pressure reliability (85.5) with proven execution in high-leverage moments for Indian uncapped prospect.",
+        "risks_and_uncertainty": "Credible interval span: 0.249; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 2490,
+        "player_name": "Mohammad Nawaz",
+        "role": "Batter",
+        "category": "Indian uncapped prospect",
+        "rrpfs_score": 64.6,
+        "posterior_mean": 0.8576,
+        "credible_interval_90": [
+          0.7886,
+          1.0093
+        ],
+        "p_top10": 0.33,
+        "clutch_delta": 0.2513,
+        "pressure_balls": 151,
+        "pressure_matches": 28,
+        "reliability_score": 94.3,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Chase Finisher",
+        "pressure_classification": "Pressure Improver",
+        "recruitment_rationale": "High pressure reliability (94.3) with proven execution in high-leverage moments for Indian uncapped prospect.",
+        "risks_and_uncertainty": "Credible interval span: 0.221; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 26906,
+        "player_name": "Angkrish Raghuvanshi",
+        "role": "Batter",
+        "category": "Indian uncapped prospect",
+        "rrpfs_score": 64.5,
+        "posterior_mean": 0.835,
+        "credible_interval_90": [
+          0.7849,
+          0.9285
+        ],
+        "p_top10": 0.114,
+        "clutch_delta": 0.0358,
+        "pressure_balls": 163,
+        "pressure_matches": 25,
+        "reliability_score": 97.6,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Collapse Stabiliser",
+        "pressure_classification": "Pressure Stabiliser",
+        "recruitment_rationale": "High pressure reliability (97.6) with proven execution in high-leverage moments for Indian uncapped prospect.",
+        "risks_and_uncertainty": "Credible interval span: 0.144; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 25669,
+        "player_name": "Priyansh Arya",
+        "role": "Batter",
+        "category": "Indian uncapped prospect",
+        "rrpfs_score": 64.4,
+        "posterior_mean": 0.8553,
+        "credible_interval_90": [
+          0.7919,
+          0.9941
+        ],
+        "p_top10": 0.276,
+        "clutch_delta": -0.483,
+        "pressure_balls": 136,
+        "pressure_matches": 20,
+        "reliability_score": 84.3,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Chase Finisher",
+        "pressure_classification": "Pressure Stabiliser",
+        "recruitment_rationale": "High pressure reliability (84.3) with proven execution in high-leverage moments for Indian uncapped prospect.",
+        "risks_and_uncertainty": "Credible interval span: 0.202; confidence tier: High Confidence."
+      }
+    ],
+    "Pace-bowling death specialist": [
+      {
+        "player_id": 23467,
+        "player_name": "Gurjapneet Singh",
+        "role": "Bowler",
+        "category": "Pace-bowling death specialist",
+        "rrpfs_score": 35.4,
+        "posterior_mean": -1.2505,
+        "credible_interval_90": [
+          -1.2927,
+          -1.1438
+        ],
+        "p_top10": 0.034,
+        "clutch_delta": 0.1063,
+        "pressure_balls": 67,
+        "pressure_matches": 10,
+        "reliability_score": 46.1,
+        "confidence_tier": "Moderate Confidence",
+        "primary_archetype": "Closer",
+        "pressure_classification": "Pressure Improver",
+        "recruitment_rationale": "High pressure reliability (46.1) with proven execution in high-leverage moments for Pace-bowling death specialist.",
+        "risks_and_uncertainty": "Credible interval span: 0.149; confidence tier: Moderate Confidence."
+      },
+      {
+        "player_id": 7325,
+        "player_name": "Harpreet Brar",
+        "role": "Bowler",
+        "category": "Pace-bowling death specialist",
+        "rrpfs_score": 35.4,
+        "posterior_mean": -1.2676,
+        "credible_interval_90": [
+          -1.3056,
+          -1.2093
+        ],
+        "p_top10": 0.006,
+        "clutch_delta": -0.0846,
+        "pressure_balls": 149,
+        "pressure_matches": 28,
+        "reliability_score": 82.9,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Contextual Contributor",
+        "pressure_classification": "Pressure Stabiliser",
+        "recruitment_rationale": "High pressure reliability (82.9) with proven execution in high-leverage moments for Pace-bowling death specialist.",
+        "risks_and_uncertainty": "Credible interval span: 0.096; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 24017,
+        "player_name": "Brian Bennett",
+        "role": "Bowler",
+        "category": "Pace-bowling death specialist",
+        "rrpfs_score": 34.7,
+        "posterior_mean": -1.252,
+        "credible_interval_90": [
+          -1.2976,
+          -1.1632
+        ],
+        "p_top10": 0.026,
+        "clutch_delta": 0.2956,
+        "pressure_balls": 33,
+        "pressure_matches": 7,
+        "reliability_score": 46.6,
+        "confidence_tier": "Emerging / Small Sample",
+        "primary_archetype": "Closer",
+        "pressure_classification": "Pressure Improver",
+        "recruitment_rationale": "High pressure reliability (46.6) with proven execution in high-leverage moments for Pace-bowling death specialist.",
+        "risks_and_uncertainty": "Credible interval span: 0.134; confidence tier: Emerging / Small Sample."
+      },
+      {
+        "player_id": 8295,
+        "player_name": "Matthew Forde",
+        "role": "Bowler",
+        "category": "Pace-bowling death specialist",
+        "rrpfs_score": 33.0,
+        "posterior_mean": -1.2762,
+        "credible_interval_90": [
+          -1.3062,
+          -1.2462
+        ],
+        "p_top10": 0.0,
+        "clutch_delta": 0.2056,
+        "pressure_balls": 107,
+        "pressure_matches": 17,
+        "reliability_score": 70.0,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Contextual Contributor",
+        "pressure_classification": "Pressure Improver",
+        "recruitment_rationale": "High pressure reliability (70.0) with proven execution in high-leverage moments for Pace-bowling death specialist.",
+        "risks_and_uncertainty": "Credible interval span: 0.06; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 781,
+        "player_name": "Sunil Narine",
+        "role": "Bowler",
+        "category": "Pace-bowling death specialist",
+        "rrpfs_score": 31.9,
+        "posterior_mean": -1.1973,
+        "credible_interval_90": [
+          -1.2711,
+          -1.0426
+        ],
+        "p_top10": 0.672,
+        "clutch_delta": -0.1901,
+        "pressure_balls": 374,
+        "pressure_matches": 50,
+        "reliability_score": 82.8,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Squeeze Bowler",
+        "pressure_classification": "Pressure Stabiliser",
+        "recruitment_rationale": "High pressure reliability (82.8) with proven execution in high-leverage moments for Pace-bowling death specialist.",
+        "risks_and_uncertainty": "Credible interval span: 0.228; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 2876,
+        "player_name": "Axar Patel",
+        "role": "Bowler",
+        "category": "Pace-bowling death specialist",
+        "rrpfs_score": 31.9,
+        "posterior_mean": -1.2117,
+        "credible_interval_90": [
+          -1.2685,
+          -1.1077
+        ],
+        "p_top10": 0.614,
+        "clutch_delta": 0.0664,
+        "pressure_balls": 709,
+        "pressure_matches": 105,
+        "reliability_score": 82.3,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Contextual Contributor",
+        "pressure_classification": "Pressure Stabiliser",
+        "recruitment_rationale": "High pressure reliability (82.3) with proven execution in high-leverage moments for Pace-bowling death specialist.",
+        "risks_and_uncertainty": "Credible interval span: 0.161; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 4373,
+        "player_name": "Mustafizur Rahman",
+        "role": "Bowler",
+        "category": "Pace-bowling death specialist",
+        "rrpfs_score": 30.5,
+        "posterior_mean": -1.2183,
+        "credible_interval_90": [
+          -1.2753,
+          -1.0992
+        ],
+        "p_top10": 0.39,
+        "clutch_delta": -0.0935,
+        "pressure_balls": 321,
+        "pressure_matches": 61,
+        "reliability_score": 82.6,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Squeeze Bowler",
+        "pressure_classification": "Pressure Stabiliser",
+        "recruitment_rationale": "High pressure reliability (82.6) with proven execution in high-leverage moments for Pace-bowling death specialist.",
+        "risks_and_uncertainty": "Credible interval span: 0.176; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 305,
+        "player_name": "Ravichandran Ashwin",
+        "role": "Bowler",
+        "category": "Pace-bowling death specialist",
+        "rrpfs_score": 29.9,
+        "posterior_mean": -1.2251,
+        "credible_interval_90": [
+          -1.2827,
+          -1.1002
+        ],
+        "p_top10": 0.338,
+        "clutch_delta": -0.0331,
+        "pressure_balls": 314,
+        "pressure_matches": 43,
+        "reliability_score": 81.9,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Contextual Contributor",
+        "pressure_classification": "Pressure Stabiliser",
+        "recruitment_rationale": "High pressure reliability (81.9) with proven execution in high-leverage moments for Pace-bowling death specialist.",
+        "risks_and_uncertainty": "Credible interval span: 0.182; confidence tier: High Confidence."
+      }
+    ],
+    "Middle-over spin controller": [
+      {
+        "player_id": 781,
+        "player_name": "Sunil Narine",
+        "role": "Bowler",
+        "category": "Middle-over spin controller",
+        "rrpfs_score": 48.7,
+        "posterior_mean": -1.1973,
+        "credible_interval_90": [
+          -1.2711,
+          -1.0426
+        ],
+        "p_top10": 0.672,
+        "clutch_delta": -0.1901,
+        "pressure_balls": 374,
+        "pressure_matches": 50,
+        "reliability_score": 82.8,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Squeeze Bowler",
+        "pressure_classification": "Pressure Stabiliser",
+        "recruitment_rationale": "High pressure reliability (82.8) with proven execution in high-leverage moments for Middle-over spin controller.",
+        "risks_and_uncertainty": "Credible interval span: 0.228; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 4373,
+        "player_name": "Mustafizur Rahman",
+        "role": "Bowler",
+        "category": "Middle-over spin controller",
+        "rrpfs_score": 46.8,
+        "posterior_mean": -1.2183,
+        "credible_interval_90": [
+          -1.2753,
+          -1.0992
+        ],
+        "p_top10": 0.39,
+        "clutch_delta": -0.0935,
+        "pressure_balls": 321,
+        "pressure_matches": 61,
+        "reliability_score": 82.6,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Squeeze Bowler",
+        "pressure_classification": "Pressure Stabiliser",
+        "recruitment_rationale": "High pressure reliability (82.6) with proven execution in high-leverage moments for Middle-over spin controller.",
+        "risks_and_uncertainty": "Credible interval span: 0.176; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 2933,
+        "player_name": "Jasprit Bumrah",
+        "role": "Bowler",
+        "category": "Middle-over spin controller",
+        "rrpfs_score": 43.9,
+        "posterior_mean": -1.2445,
+        "credible_interval_90": [
+          -1.289,
+          -1.1502
+        ],
+        "p_top10": 0.156,
+        "clutch_delta": -0.3197,
+        "pressure_balls": 409,
+        "pressure_matches": 63,
+        "reliability_score": 81.9,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Squeeze Bowler",
+        "pressure_classification": "Pressure Deteriorator",
+        "recruitment_rationale": "High pressure reliability (81.9) with proven execution in high-leverage moments for Middle-over spin controller.",
+        "risks_and_uncertainty": "Credible interval span: 0.139; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 7920,
+        "player_name": "Nathan Ellis",
+        "role": "Bowler",
+        "category": "Middle-over spin controller",
+        "rrpfs_score": 42.7,
+        "posterior_mean": -1.2403,
+        "credible_interval_90": [
+          -1.2859,
+          -1.1409
+        ],
+        "p_top10": 0.076,
+        "clutch_delta": -0.0754,
+        "pressure_balls": 222,
+        "pressure_matches": 37,
+        "reliability_score": 81.6,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Squeeze Bowler",
+        "pressure_classification": "Pressure Improver",
+        "recruitment_rationale": "High pressure reliability (81.6) with proven execution in high-leverage moments for Middle-over spin controller.",
+        "risks_and_uncertainty": "Credible interval span: 0.145; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 8661,
+        "player_name": "Matheesha Pathirana",
+        "role": "Bowler",
+        "category": "Middle-over spin controller",
+        "rrpfs_score": 42.7,
+        "posterior_mean": -1.2542,
+        "credible_interval_90": [
+          -1.2928,
+          -1.1817
+        ],
+        "p_top10": 0.012,
+        "clutch_delta": -0.1787,
+        "pressure_balls": 273,
+        "pressure_matches": 37,
+        "reliability_score": 81.6,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Squeeze Bowler",
+        "pressure_classification": "Pressure Deteriorator",
+        "recruitment_rationale": "High pressure reliability (81.6) with proven execution in high-leverage moments for Middle-over spin controller.",
+        "risks_and_uncertainty": "Credible interval span: 0.111; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 7364,
+        "player_name": "Haris Rauf",
+        "role": "Bowler",
+        "category": "Middle-over spin controller",
+        "rrpfs_score": 42.5,
+        "posterior_mean": -1.2777,
+        "credible_interval_90": [
+          -1.3243,
+          -1.227
+        ],
+        "p_top10": 0.004,
+        "clutch_delta": -0.1143,
+        "pressure_balls": 251,
+        "pressure_matches": 40,
+        "reliability_score": 82.5,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Squeeze Bowler",
+        "pressure_classification": "Pressure Stabiliser",
+        "recruitment_rationale": "High pressure reliability (82.5) with proven execution in high-leverage moments for Middle-over spin controller.",
+        "risks_and_uncertainty": "Credible interval span: 0.097; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 4641,
+        "player_name": "Lungi Ngidi",
+        "role": "Bowler",
+        "category": "Middle-over spin controller",
+        "rrpfs_score": 42.2,
+        "posterior_mean": -1.299,
+        "credible_interval_90": [
+          -1.3657,
+          -1.2611
+        ],
+        "p_top10": 0.0,
+        "clutch_delta": -0.1235,
+        "pressure_balls": 195,
+        "pressure_matches": 27,
+        "reliability_score": 83.7,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Squeeze Bowler",
+        "pressure_classification": "Pressure Deteriorator",
+        "recruitment_rationale": "High pressure reliability (83.7) with proven execution in high-leverage moments for Middle-over spin controller.",
+        "risks_and_uncertainty": "Credible interval span: 0.105; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 5979,
+        "player_name": "Abrar Ahmed",
+        "role": "Bowler",
+        "category": "Middle-over spin controller",
+        "rrpfs_score": 42.1,
+        "posterior_mean": -1.2924,
+        "credible_interval_90": [
+          -1.3624,
+          -1.25
+        ],
+        "p_top10": 0.0,
+        "clutch_delta": -0.251,
+        "pressure_balls": 184,
+        "pressure_matches": 32,
+        "reliability_score": 83.1,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Squeeze Bowler",
+        "pressure_classification": "Pressure Deteriorator",
+        "recruitment_rationale": "High pressure reliability (83.1) with proven execution in high-leverage moments for Middle-over spin controller.",
+        "risks_and_uncertainty": "Credible interval span: 0.112; confidence tier: High Confidence."
+      }
+    ],
+    "Wicket-taking spinner": [
+      {
+        "player_id": 781,
+        "player_name": "Sunil Narine",
+        "role": "Bowler",
+        "category": "Wicket-taking spinner",
+        "rrpfs_score": 31.9,
+        "posterior_mean": -1.1973,
+        "credible_interval_90": [
+          -1.2711,
+          -1.0426
+        ],
+        "p_top10": 0.672,
+        "clutch_delta": -0.1901,
+        "pressure_balls": 374,
+        "pressure_matches": 50,
+        "reliability_score": 82.8,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Squeeze Bowler",
+        "pressure_classification": "Pressure Stabiliser",
+        "recruitment_rationale": "High pressure reliability (82.8) with proven execution in high-leverage moments for Wicket-taking spinner.",
+        "risks_and_uncertainty": "Credible interval span: 0.228; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 2876,
+        "player_name": "Axar Patel",
+        "role": "Bowler",
+        "category": "Wicket-taking spinner",
+        "rrpfs_score": 31.9,
+        "posterior_mean": -1.2117,
+        "credible_interval_90": [
+          -1.2685,
+          -1.1077
+        ],
+        "p_top10": 0.614,
+        "clutch_delta": 0.0664,
+        "pressure_balls": 709,
+        "pressure_matches": 105,
+        "reliability_score": 82.3,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Contextual Contributor",
+        "pressure_classification": "Pressure Stabiliser",
+        "recruitment_rationale": "High pressure reliability (82.3) with proven execution in high-leverage moments for Wicket-taking spinner.",
+        "risks_and_uncertainty": "Credible interval span: 0.161; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 6256,
+        "player_name": "Varun Chakravarthy",
+        "role": "Bowler",
+        "category": "Wicket-taking spinner",
+        "rrpfs_score": 29.7,
+        "posterior_mean": -1.2218,
+        "credible_interval_90": [
+          -1.277,
+          -1.1114
+        ],
+        "p_top10": 0.396,
+        "clutch_delta": -0.0169,
+        "pressure_balls": 461,
+        "pressure_matches": 68,
+        "reliability_score": 82.9,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Contextual Contributor",
+        "pressure_classification": "Pressure Improver",
+        "recruitment_rationale": "High pressure reliability (82.9) with proven execution in high-leverage moments for Wicket-taking spinner.",
+        "risks_and_uncertainty": "Credible interval span: 0.166; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 4373,
+        "player_name": "Mustafizur Rahman",
+        "role": "Bowler",
+        "category": "Wicket-taking spinner",
+        "rrpfs_score": 29.3,
+        "posterior_mean": -1.2183,
+        "credible_interval_90": [
+          -1.2753,
+          -1.0992
+        ],
+        "p_top10": 0.39,
+        "clutch_delta": -0.0935,
+        "pressure_balls": 321,
+        "pressure_matches": 61,
+        "reliability_score": 82.6,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Squeeze Bowler",
+        "pressure_classification": "Pressure Stabiliser",
+        "recruitment_rationale": "High pressure reliability (82.6) with proven execution in high-leverage moments for Wicket-taking spinner.",
+        "risks_and_uncertainty": "Credible interval span: 0.176; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 305,
+        "player_name": "Ravichandran Ashwin",
+        "role": "Bowler",
+        "category": "Wicket-taking spinner",
+        "rrpfs_score": 28.8,
+        "posterior_mean": -1.2251,
+        "credible_interval_90": [
+          -1.2827,
+          -1.1002
+        ],
+        "p_top10": 0.338,
+        "clutch_delta": -0.0331,
+        "pressure_balls": 314,
+        "pressure_matches": 43,
+        "reliability_score": 81.9,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Contextual Contributor",
+        "pressure_classification": "Pressure Stabiliser",
+        "recruitment_rationale": "High pressure reliability (81.9) with proven execution in high-leverage moments for Wicket-taking spinner.",
+        "risks_and_uncertainty": "Credible interval span: 0.182; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 1612,
+        "player_name": "Yuzvendra Chahal",
+        "role": "Bowler",
+        "category": "Wicket-taking spinner",
+        "rrpfs_score": 28.7,
+        "posterior_mean": -1.2299,
+        "credible_interval_90": [
+          -1.2832,
+          -1.1254
+        ],
+        "p_top10": 0.322,
+        "clutch_delta": 0.0885,
+        "pressure_balls": 502,
+        "pressure_matches": 75,
+        "reliability_score": 81.1,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Contextual Contributor",
+        "pressure_classification": "Pressure Stabiliser",
+        "recruitment_rationale": "High pressure reliability (81.1) with proven execution in high-leverage moments for Wicket-taking spinner.",
+        "risks_and_uncertainty": "Credible interval span: 0.158; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 6523,
+        "player_name": "Blessing Muzarabani",
+        "role": "Bowler",
+        "category": "Wicket-taking spinner",
+        "rrpfs_score": 27.9,
+        "posterior_mean": -1.2287,
+        "credible_interval_90": [
+          -1.284,
+          -1.0961
+        ],
+        "p_top10": 0.214,
+        "clutch_delta": -0.1346,
+        "pressure_balls": 176,
+        "pressure_matches": 28,
+        "reliability_score": 84.3,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Contextual Contributor",
+        "pressure_classification": "Pressure Stabiliser",
+        "recruitment_rationale": "High pressure reliability (84.3) with proven execution in high-leverage moments for Wicket-taking spinner.",
+        "risks_and_uncertainty": "Credible interval span: 0.188; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 7967,
+        "player_name": "Noor Ahmad",
+        "role": "Bowler",
+        "category": "Wicket-taking spinner",
+        "rrpfs_score": 27.4,
+        "posterior_mean": -1.2397,
+        "credible_interval_90": [
+          -1.2868,
+          -1.1505
+        ],
+        "p_top10": 0.186,
+        "clutch_delta": 0.0086,
+        "pressure_balls": 387,
+        "pressure_matches": 55,
+        "reliability_score": 82.2,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Contextual Contributor",
+        "pressure_classification": "Pressure Stabiliser",
+        "recruitment_rationale": "High pressure reliability (82.2) with proven execution in high-leverage moments for Wicket-taking spinner.",
+        "risks_and_uncertainty": "Credible interval span: 0.136; confidence tier: High Confidence."
+      }
+    ],
+    "Powerplay wicket-taking fast bowler": [
+      {
+        "player_id": 781,
+        "player_name": "Sunil Narine",
+        "role": "Bowler",
+        "category": "Powerplay wicket-taking fast bowler",
+        "rrpfs_score": 41.9,
+        "posterior_mean": -1.1973,
+        "credible_interval_90": [
+          -1.2711,
+          -1.0426
+        ],
+        "p_top10": 0.672,
+        "clutch_delta": -0.1901,
+        "pressure_balls": 374,
+        "pressure_matches": 50,
+        "reliability_score": 82.8,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Squeeze Bowler",
+        "pressure_classification": "Pressure Stabiliser",
+        "recruitment_rationale": "High pressure reliability (82.8) with proven execution in high-leverage moments for Powerplay wicket-taking fast bowler.",
+        "risks_and_uncertainty": "Credible interval span: 0.228; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 2876,
+        "player_name": "Axar Patel",
+        "role": "Bowler",
+        "category": "Powerplay wicket-taking fast bowler",
+        "rrpfs_score": 41.9,
+        "posterior_mean": -1.2117,
+        "credible_interval_90": [
+          -1.2685,
+          -1.1077
+        ],
+        "p_top10": 0.614,
+        "clutch_delta": 0.0664,
+        "pressure_balls": 709,
+        "pressure_matches": 105,
+        "reliability_score": 82.3,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Contextual Contributor",
+        "pressure_classification": "Pressure Stabiliser",
+        "recruitment_rationale": "High pressure reliability (82.3) with proven execution in high-leverage moments for Powerplay wicket-taking fast bowler.",
+        "risks_and_uncertainty": "Credible interval span: 0.161; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 6256,
+        "player_name": "Varun Chakravarthy",
+        "role": "Bowler",
+        "category": "Powerplay wicket-taking fast bowler",
+        "rrpfs_score": 39.7,
+        "posterior_mean": -1.2218,
+        "credible_interval_90": [
+          -1.277,
+          -1.1114
+        ],
+        "p_top10": 0.396,
+        "clutch_delta": -0.0169,
+        "pressure_balls": 461,
+        "pressure_matches": 68,
+        "reliability_score": 82.9,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Contextual Contributor",
+        "pressure_classification": "Pressure Improver",
+        "recruitment_rationale": "High pressure reliability (82.9) with proven execution in high-leverage moments for Powerplay wicket-taking fast bowler.",
+        "risks_and_uncertainty": "Credible interval span: 0.166; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 4373,
+        "player_name": "Mustafizur Rahman",
+        "role": "Bowler",
+        "category": "Powerplay wicket-taking fast bowler",
+        "rrpfs_score": 39.3,
+        "posterior_mean": -1.2183,
+        "credible_interval_90": [
+          -1.2753,
+          -1.0992
+        ],
+        "p_top10": 0.39,
+        "clutch_delta": -0.0935,
+        "pressure_balls": 321,
+        "pressure_matches": 61,
+        "reliability_score": 82.6,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Squeeze Bowler",
+        "pressure_classification": "Pressure Stabiliser",
+        "recruitment_rationale": "High pressure reliability (82.6) with proven execution in high-leverage moments for Powerplay wicket-taking fast bowler.",
+        "risks_and_uncertainty": "Credible interval span: 0.176; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 305,
+        "player_name": "Ravichandran Ashwin",
+        "role": "Bowler",
+        "category": "Powerplay wicket-taking fast bowler",
+        "rrpfs_score": 38.8,
+        "posterior_mean": -1.2251,
+        "credible_interval_90": [
+          -1.2827,
+          -1.1002
+        ],
+        "p_top10": 0.338,
+        "clutch_delta": -0.0331,
+        "pressure_balls": 314,
+        "pressure_matches": 43,
+        "reliability_score": 81.9,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Contextual Contributor",
+        "pressure_classification": "Pressure Stabiliser",
+        "recruitment_rationale": "High pressure reliability (81.9) with proven execution in high-leverage moments for Powerplay wicket-taking fast bowler.",
+        "risks_and_uncertainty": "Credible interval span: 0.182; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 1612,
+        "player_name": "Yuzvendra Chahal",
+        "role": "Bowler",
+        "category": "Powerplay wicket-taking fast bowler",
+        "rrpfs_score": 38.7,
+        "posterior_mean": -1.2299,
+        "credible_interval_90": [
+          -1.2832,
+          -1.1254
+        ],
+        "p_top10": 0.322,
+        "clutch_delta": 0.0885,
+        "pressure_balls": 502,
+        "pressure_matches": 75,
+        "reliability_score": 81.1,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Contextual Contributor",
+        "pressure_classification": "Pressure Stabiliser",
+        "recruitment_rationale": "High pressure reliability (81.1) with proven execution in high-leverage moments for Powerplay wicket-taking fast bowler.",
+        "risks_and_uncertainty": "Credible interval span: 0.158; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 6523,
+        "player_name": "Blessing Muzarabani",
+        "role": "Bowler",
+        "category": "Powerplay wicket-taking fast bowler",
+        "rrpfs_score": 37.9,
+        "posterior_mean": -1.2287,
+        "credible_interval_90": [
+          -1.284,
+          -1.0961
+        ],
+        "p_top10": 0.214,
+        "clutch_delta": -0.1346,
+        "pressure_balls": 176,
+        "pressure_matches": 28,
+        "reliability_score": 84.3,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Contextual Contributor",
+        "pressure_classification": "Pressure Stabiliser",
+        "recruitment_rationale": "High pressure reliability (84.3) with proven execution in high-leverage moments for Powerplay wicket-taking fast bowler.",
+        "risks_and_uncertainty": "Credible interval span: 0.188; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 7967,
+        "player_name": "Noor Ahmad",
+        "role": "Bowler",
+        "category": "Powerplay wicket-taking fast bowler",
+        "rrpfs_score": 37.4,
+        "posterior_mean": -1.2397,
+        "credible_interval_90": [
+          -1.2868,
+          -1.1505
+        ],
+        "p_top10": 0.186,
+        "clutch_delta": 0.0086,
+        "pressure_balls": 387,
+        "pressure_matches": 55,
+        "reliability_score": 82.2,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Contextual Contributor",
+        "pressure_classification": "Pressure Stabiliser",
+        "recruitment_rationale": "High pressure reliability (82.2) with proven execution in high-leverage moments for Powerplay wicket-taking fast bowler.",
+        "risks_and_uncertainty": "Credible interval span: 0.136; confidence tier: High Confidence."
+      }
+    ],
+    "Overseas specialist": [
+      {
+        "player_id": 781,
+        "player_name": "Sunil Narine",
+        "role": "Bowler",
+        "category": "Overseas specialist",
+        "rrpfs_score": 44.9,
+        "posterior_mean": -1.1973,
+        "credible_interval_90": [
+          -1.2711,
+          -1.0426
+        ],
+        "p_top10": 0.672,
+        "clutch_delta": -0.1901,
+        "pressure_balls": 374,
+        "pressure_matches": 50,
+        "reliability_score": 82.8,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Squeeze Bowler",
+        "pressure_classification": "Pressure Stabiliser",
+        "recruitment_rationale": "High pressure reliability (82.8) with proven execution in high-leverage moments for Overseas specialist.",
+        "risks_and_uncertainty": "Credible interval span: 0.228; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 2876,
+        "player_name": "Axar Patel",
+        "role": "Bowler",
+        "category": "Overseas specialist",
+        "rrpfs_score": 44.9,
+        "posterior_mean": -1.2117,
+        "credible_interval_90": [
+          -1.2685,
+          -1.1077
+        ],
+        "p_top10": 0.614,
+        "clutch_delta": 0.0664,
+        "pressure_balls": 709,
+        "pressure_matches": 105,
+        "reliability_score": 82.3,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Contextual Contributor",
+        "pressure_classification": "Pressure Stabiliser",
+        "recruitment_rationale": "High pressure reliability (82.3) with proven execution in high-leverage moments for Overseas specialist.",
+        "risks_and_uncertainty": "Credible interval span: 0.161; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 6256,
+        "player_name": "Varun Chakravarthy",
+        "role": "Bowler",
+        "category": "Overseas specialist",
+        "rrpfs_score": 42.7,
+        "posterior_mean": -1.2218,
+        "credible_interval_90": [
+          -1.277,
+          -1.1114
+        ],
+        "p_top10": 0.396,
+        "clutch_delta": -0.0169,
+        "pressure_balls": 461,
+        "pressure_matches": 68,
+        "reliability_score": 82.9,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Contextual Contributor",
+        "pressure_classification": "Pressure Improver",
+        "recruitment_rationale": "High pressure reliability (82.9) with proven execution in high-leverage moments for Overseas specialist.",
+        "risks_and_uncertainty": "Credible interval span: 0.166; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 4373,
+        "player_name": "Mustafizur Rahman",
+        "role": "Bowler",
+        "category": "Overseas specialist",
+        "rrpfs_score": 42.3,
+        "posterior_mean": -1.2183,
+        "credible_interval_90": [
+          -1.2753,
+          -1.0992
+        ],
+        "p_top10": 0.39,
+        "clutch_delta": -0.0935,
+        "pressure_balls": 321,
+        "pressure_matches": 61,
+        "reliability_score": 82.6,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Squeeze Bowler",
+        "pressure_classification": "Pressure Stabiliser",
+        "recruitment_rationale": "High pressure reliability (82.6) with proven execution in high-leverage moments for Overseas specialist.",
+        "risks_and_uncertainty": "Credible interval span: 0.176; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 305,
+        "player_name": "Ravichandran Ashwin",
+        "role": "Bowler",
+        "category": "Overseas specialist",
+        "rrpfs_score": 41.8,
+        "posterior_mean": -1.2251,
+        "credible_interval_90": [
+          -1.2827,
+          -1.1002
+        ],
+        "p_top10": 0.338,
+        "clutch_delta": -0.0331,
+        "pressure_balls": 314,
+        "pressure_matches": 43,
+        "reliability_score": 81.9,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Contextual Contributor",
+        "pressure_classification": "Pressure Stabiliser",
+        "recruitment_rationale": "High pressure reliability (81.9) with proven execution in high-leverage moments for Overseas specialist.",
+        "risks_and_uncertainty": "Credible interval span: 0.182; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 1612,
+        "player_name": "Yuzvendra Chahal",
+        "role": "Bowler",
+        "category": "Overseas specialist",
+        "rrpfs_score": 41.7,
+        "posterior_mean": -1.2299,
+        "credible_interval_90": [
+          -1.2832,
+          -1.1254
+        ],
+        "p_top10": 0.322,
+        "clutch_delta": 0.0885,
+        "pressure_balls": 502,
+        "pressure_matches": 75,
+        "reliability_score": 81.1,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Contextual Contributor",
+        "pressure_classification": "Pressure Stabiliser",
+        "recruitment_rationale": "High pressure reliability (81.1) with proven execution in high-leverage moments for Overseas specialist.",
+        "risks_and_uncertainty": "Credible interval span: 0.158; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 6523,
+        "player_name": "Blessing Muzarabani",
+        "role": "Bowler",
+        "category": "Overseas specialist",
+        "rrpfs_score": 40.9,
+        "posterior_mean": -1.2287,
+        "credible_interval_90": [
+          -1.284,
+          -1.0961
+        ],
+        "p_top10": 0.214,
+        "clutch_delta": -0.1346,
+        "pressure_balls": 176,
+        "pressure_matches": 28,
+        "reliability_score": 84.3,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Contextual Contributor",
+        "pressure_classification": "Pressure Stabiliser",
+        "recruitment_rationale": "High pressure reliability (84.3) with proven execution in high-leverage moments for Overseas specialist.",
+        "risks_and_uncertainty": "Credible interval span: 0.188; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 7967,
+        "player_name": "Noor Ahmad",
+        "role": "Bowler",
+        "category": "Overseas specialist",
+        "rrpfs_score": 40.4,
+        "posterior_mean": -1.2397,
+        "credible_interval_90": [
+          -1.2868,
+          -1.1505
+        ],
+        "p_top10": 0.186,
+        "clutch_delta": 0.0086,
+        "pressure_balls": 387,
+        "pressure_matches": 55,
+        "reliability_score": 82.2,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Contextual Contributor",
+        "pressure_classification": "Pressure Stabiliser",
+        "recruitment_rationale": "High pressure reliability (82.2) with proven execution in high-leverage moments for Overseas specialist.",
+        "risks_and_uncertainty": "Credible interval span: 0.136; confidence tier: High Confidence."
+      }
+    ],
+    "Genuine all-rounder": [
+      {
+        "player_id": 6281,
+        "player_name": "Abhishek Sharma",
+        "role": "Batter",
+        "category": "Genuine all-rounder",
+        "rrpfs_score": 74.4,
+        "posterior_mean": 0.9031,
+        "credible_interval_90": [
+          0.802,
+          1.0857
+        ],
+        "p_top10": 0.842,
+        "clutch_delta": -0.3479,
+        "pressure_balls": 631,
+        "pressure_matches": 86,
+        "reliability_score": 93.5,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Chase Finisher",
+        "pressure_classification": "Pressure Stabiliser",
+        "recruitment_rationale": "High pressure reliability (93.5) with proven execution in high-leverage moments for Genuine all-rounder.",
+        "risks_and_uncertainty": "Credible interval span: 0.284; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 4260,
+        "player_name": "Heinrich Klaasen",
+        "role": "Batter",
+        "category": "Genuine all-rounder",
+        "rrpfs_score": 67.3,
+        "posterior_mean": 0.8641,
+        "credible_interval_90": [
+          0.7971,
+          0.9977
+        ],
+        "p_top10": 0.54,
+        "clutch_delta": -0.0461,
+        "pressure_balls": 331,
+        "pressure_matches": 44,
+        "reliability_score": 96.4,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Chase Finisher",
+        "pressure_classification": "Pressure Improver",
+        "recruitment_rationale": "High pressure reliability (96.4) with proven execution in high-leverage moments for Genuine all-rounder.",
+        "risks_and_uncertainty": "Credible interval span: 0.201; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 1699,
+        "player_name": "Suryakumar Yadav",
+        "role": "Batter",
+        "category": "Genuine all-rounder",
+        "rrpfs_score": 66.8,
+        "posterior_mean": 0.8625,
+        "credible_interval_90": [
+          0.8012,
+          0.9827
+        ],
+        "p_top10": 0.592,
+        "clutch_delta": -0.1816,
+        "pressure_balls": 692,
+        "pressure_matches": 96,
+        "reliability_score": 94.2,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Chase Finisher",
+        "pressure_classification": "Pressure Stabiliser",
+        "recruitment_rationale": "High pressure reliability (94.2) with proven execution in high-leverage moments for Genuine all-rounder.",
+        "risks_and_uncertainty": "Credible interval span: 0.181; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 818,
+        "player_name": "Mitchell Marsh",
+        "role": "Batter",
+        "category": "Genuine all-rounder",
+        "rrpfs_score": 66.5,
+        "posterior_mean": 0.8613,
+        "credible_interval_90": [
+          0.7928,
+          0.9881
+        ],
+        "p_top10": 0.574,
+        "clutch_delta": -0.1151,
+        "pressure_balls": 467,
+        "pressure_matches": 64,
+        "reliability_score": 93.8,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Chase Finisher",
+        "pressure_classification": "Pressure Stabiliser",
+        "recruitment_rationale": "High pressure reliability (93.8) with proven execution in high-leverage moments for Genuine all-rounder.",
+        "risks_and_uncertainty": "Credible interval span: 0.195; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 2490,
+        "player_name": "Mohammad Nawaz",
+        "role": "Batter",
+        "category": "Genuine all-rounder",
+        "rrpfs_score": 64.6,
+        "posterior_mean": 0.8576,
+        "credible_interval_90": [
+          0.7886,
+          1.0093
+        ],
+        "p_top10": 0.33,
+        "clutch_delta": 0.2513,
+        "pressure_balls": 151,
+        "pressure_matches": 28,
+        "reliability_score": 94.3,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Chase Finisher",
+        "pressure_classification": "Pressure Improver",
+        "recruitment_rationale": "High pressure reliability (94.3) with proven execution in high-leverage moments for Genuine all-rounder.",
+        "risks_and_uncertainty": "Credible interval span: 0.221; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 4847,
+        "player_name": "Finn Allen",
+        "role": "Batter",
+        "category": "Genuine all-rounder",
+        "rrpfs_score": 63.8,
+        "posterior_mean": 0.8604,
+        "credible_interval_90": [
+          0.7929,
+          0.9861
+        ],
+        "p_top10": 0.344,
+        "clutch_delta": -0.1888,
+        "pressure_balls": 240,
+        "pressure_matches": 38,
+        "reliability_score": 93.7,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Chase Finisher",
+        "pressure_classification": "Pressure Improver",
+        "recruitment_rationale": "High pressure reliability (93.7) with proven execution in high-leverage moments for Genuine all-rounder.",
+        "risks_and_uncertainty": "Credible interval span: 0.193; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 4755,
+        "player_name": "Shivam Dube",
+        "role": "Batter",
+        "category": "Genuine all-rounder",
+        "rrpfs_score": 63.6,
+        "posterior_mean": 0.8527,
+        "credible_interval_90": [
+          0.7904,
+          0.9808
+        ],
+        "p_top10": 0.37,
+        "clutch_delta": 0.0199,
+        "pressure_balls": 426,
+        "pressure_matches": 70,
+        "reliability_score": 94.0,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Chase Finisher",
+        "pressure_classification": "Pressure Improver",
+        "recruitment_rationale": "High pressure reliability (94.0) with proven execution in high-leverage moments for Genuine all-rounder.",
+        "risks_and_uncertainty": "Credible interval span: 0.19; confidence tier: High Confidence."
+      },
+      {
+        "player_id": 7901,
+        "player_name": "Parvez Emon",
+        "role": "Batter",
+        "category": "Genuine all-rounder",
+        "rrpfs_score": 62.0,
+        "posterior_mean": 0.8485,
+        "credible_interval_90": [
+          0.7906,
+          0.9587
+        ],
+        "p_top10": 0.238,
+        "clutch_delta": 0.0767,
+        "pressure_balls": 186,
+        "pressure_matches": 25,
+        "reliability_score": 94.4,
+        "confidence_tier": "High Confidence",
+        "primary_archetype": "Chase Finisher",
+        "pressure_classification": "Pressure Improver",
+        "recruitment_rationale": "High pressure reliability (94.4) with proven execution in high-leverage moments for Genuine all-rounder.",
+        "risks_and_uncertainty": "Credible interval span: 0.168; confidence tier: High Confidence."
+      }
+    ]
+  },
+  "pressure_specialists": [
+    {
+      "player_id": 19316,
+      "player_name": "Maheesh Theekshana",
+      "role": "Batter",
+      "clutch_delta": 0.8151,
+      "posterior_mean": 0.7543,
+      "pressure_balls": 48,
+      "reliability_score": 62.3,
+      "archetype": "Collapse Stabiliser",
+      "specialist_insight": "Outperforms baseline by 0.815 residual points under high leverage. Thrives when match is on the line."
+    },
+    {
+      "player_id": 7338,
+      "player_name": "Haider Ali",
+      "role": "Batter",
+      "clutch_delta": 0.5893,
+      "posterior_mean": 0.8009,
+      "pressure_balls": 63,
+      "reliability_score": 63.9,
+      "archetype": "Collapse Stabiliser",
+      "specialist_insight": "Outperforms baseline by 0.589 residual points under high leverage. Thrives when match is on the line."
+    },
+    {
+      "player_id": 4494,
+      "player_name": "Abhinav Manohar",
+      "role": "Batter",
+      "clutch_delta": 0.4683,
+      "posterior_mean": 0.8067,
+      "pressure_balls": 56,
+      "reliability_score": 65.8,
+      "archetype": "Collapse Stabiliser",
+      "specialist_insight": "Outperforms baseline by 0.468 residual points under high leverage. Thrives when match is on the line."
+    },
+    {
+      "player_id": 24887,
+      "player_name": "Innocent Kaia",
+      "role": "Batter",
+      "clutch_delta": 0.4078,
+      "posterior_mean": 0.7987,
+      "pressure_balls": 72,
+      "reliability_score": 68.4,
+      "archetype": "Collapse Stabiliser",
+      "specialist_insight": "Outperforms baseline by 0.408 residual points under high leverage. Thrives when match is on the line."
+    },
+    {
+      "player_id": 2930,
+      "player_name": "Rassie van der Dussen",
+      "role": "Batter",
+      "clutch_delta": 0.3863,
+      "posterior_mean": 0.7977,
+      "pressure_balls": 106,
+      "reliability_score": 76.8,
+      "archetype": "Chase Finisher",
+      "specialist_insight": "Outperforms baseline by 0.386 residual points under high leverage. Thrives when match is on the line."
+    },
+    {
+      "player_id": 6466,
+      "player_name": "Atharwa Taide",
+      "role": "Batter",
+      "clutch_delta": 0.3812,
+      "posterior_mean": 0.8029,
+      "pressure_balls": 60,
+      "reliability_score": 61.9,
+      "archetype": "Chase Finisher",
+      "specialist_insight": "Outperforms baseline by 0.381 residual points under high leverage. Thrives when match is on the line."
+    },
+    {
+      "player_id": 360,
+      "player_name": "Bhuvneshwar Kumar",
+      "role": "Batter",
+      "clutch_delta": 0.38,
+      "posterior_mean": 0.7647,
+      "pressure_balls": 59,
+      "reliability_score": 70.3,
+      "archetype": "Collapse Stabiliser",
+      "specialist_insight": "Outperforms baseline by 0.38 residual points under high leverage. Thrives when match is on the line."
+    },
+    {
+      "player_id": 4867,
+      "player_name": "Wesley Madhevere",
+      "role": "Batter",
+      "clutch_delta": 0.362,
+      "posterior_mean": 0.75,
+      "pressure_balls": 115,
+      "reliability_score": 88.0,
+      "archetype": "Collapse Stabiliser",
+      "specialist_insight": "Outperforms baseline by 0.362 residual points under high leverage. Thrives when match is on the line."
+    },
+    {
+      "player_id": 8221,
+      "player_name": "Nitish Reddy",
+      "role": "Bowler",
+      "clutch_delta": 0.35,
+      "posterior_mean": -1.2585,
+      "pressure_balls": 158,
+      "reliability_score": 83.5,
+      "archetype": "Contextual Contributor",
+      "specialist_insight": "Outperforms baseline by 0.35 residual points under high leverage. Thrives when match is on the line."
+    },
+    {
+      "player_id": 109,
+      "player_name": "Wriddhiman Saha",
+      "role": "Batter",
+      "clutch_delta": 0.343,
+      "posterior_mean": 0.7999,
+      "pressure_balls": 116,
+      "reliability_score": 88.5,
+      "archetype": "Collapse Stabiliser",
+      "specialist_insight": "Outperforms baseline by 0.343 residual points under high leverage. Thrives when match is on the line."
+    },
+    {
+      "player_id": 3954,
+      "player_name": "Andrew Balbirnie",
+      "role": "Batter",
+      "clutch_delta": 0.334,
+      "posterior_mean": 0.7898,
+      "pressure_balls": 152,
+      "reliability_score": 83.7,
+      "archetype": "Chase Finisher",
+      "specialist_insight": "Outperforms baseline by 0.334 residual points under high leverage. Thrives when match is on the line."
+    },
+    {
+      "player_id": 4900,
+      "player_name": "Wanindu Hasaranga",
+      "role": "Batter",
+      "clutch_delta": 0.3189,
+      "posterior_mean": 0.8085,
+      "pressure_balls": 159,
+      "reliability_score": 94.1,
+      "archetype": "Chase Finisher",
+      "specialist_insight": "Outperforms baseline by 0.319 residual points under high leverage. Thrives when match is on the line."
+    },
+    {
+      "player_id": 395,
+      "player_name": "Karn Sharma",
+      "role": "Bowler",
+      "clutch_delta": 0.3075,
+      "posterior_mean": -1.2927,
+      "pressure_balls": 96,
+      "reliability_score": 70.3,
+      "archetype": "Contextual Contributor",
+      "specialist_insight": "Outperforms baseline by 0.307 residual points under high leverage. Thrives when match is on the line."
+    },
+    {
+      "player_id": 6423,
+      "player_name": "Riyan Parag",
+      "role": "Bowler",
+      "clutch_delta": 0.304,
+      "posterior_mean": -1.2739,
+      "pressure_balls": 87,
+      "reliability_score": 67.9,
+      "archetype": "Contextual Contributor",
+      "specialist_insight": "Outperforms baseline by 0.304 residual points under high leverage. Thrives when match is on the line."
+    },
+    {
+      "player_id": 3605,
+      "player_name": "Aiden Markram",
+      "role": "Bowler",
+      "clutch_delta": 0.298,
+      "posterior_mean": -1.2973,
+      "pressure_balls": 135,
+      "reliability_score": 82.4,
+      "archetype": "Contextual Contributor",
+      "specialist_insight": "Outperforms baseline by 0.298 residual points under high leverage. Thrives when match is on the line."
+    }
+  ],
+  "hidden_value_candidates": [
+    {
+      "player_id": 26906,
+      "player_name": "Angkrish Raghuvanshi",
+      "role": "Batter",
+      "posterior_mean": 0.835,
+      "reliability_score": 97.6,
+      "p_top10": 0.114,
+      "pressure_balls": 163,
+      "archetype": "Collapse Stabiliser",
+      "hidden_value_insight": "Under-the-radar auction target: reliable sample size, exceptional match consistency, lower auction price pressure."
+    },
+    {
+      "player_id": 4722,
+      "player_name": "Rashid Khan",
+      "role": "Batter",
+      "posterior_mean": 0.8372,
+      "reliability_score": 96.3,
+      "p_top10": 0.114,
+      "pressure_balls": 118,
+      "archetype": "Chase Finisher",
+      "hidden_value_insight": "Under-the-radar auction target: reliable sample size, exceptional match consistency, lower auction price pressure."
+    },
+    {
+      "player_id": 7216,
+      "player_name": "Prabhsimran Singh",
+      "role": "Batter",
+      "posterior_mean": 0.8461,
+      "reliability_score": 96.2,
+      "p_top10": 0.262,
+      "pressure_balls": 297,
+      "archetype": "Chase Finisher",
+      "hidden_value_insight": "Under-the-radar auction target: reliable sample size, exceptional match consistency, lower auction price pressure."
+    },
+    {
+      "player_id": 5939,
+      "player_name": "Cameron Green",
+      "role": "Batter",
+      "posterior_mean": 0.8338,
+      "reliability_score": 96.2,
+      "p_top10": 0.138,
+      "pressure_balls": 300,
+      "archetype": "Chase Finisher",
+      "hidden_value_insight": "Under-the-radar auction target: reliable sample size, exceptional match consistency, lower auction price pressure."
+    },
+    {
+      "player_id": 3647,
+      "player_name": "Shreyas Iyer",
+      "role": "Batter",
+      "posterior_mean": 0.8337,
+      "reliability_score": 96.1,
+      "p_top10": 0.22,
+      "pressure_balls": 506,
+      "archetype": "Chase Finisher",
+      "hidden_value_insight": "Under-the-radar auction target: reliable sample size, exceptional match consistency, lower auction price pressure."
+    },
+    {
+      "player_id": 5039,
+      "player_name": "Rajat Patidar",
+      "role": "Batter",
+      "posterior_mean": 0.8381,
+      "reliability_score": 95.9,
+      "p_top10": 0.168,
+      "pressure_balls": 239,
+      "archetype": "Chase Finisher",
+      "hidden_value_insight": "Under-the-radar auction target: reliable sample size, exceptional match consistency, lower auction price pressure."
+    },
+    {
+      "player_id": 1440,
+      "player_name": "Rahul Tripathi",
+      "role": "Batter",
+      "posterior_mean": 0.8326,
+      "reliability_score": 95.7,
+      "p_top10": 0.118,
+      "pressure_balls": 191,
+      "archetype": "Chase Finisher",
+      "hidden_value_insight": "Under-the-radar auction target: reliable sample size, exceptional match consistency, lower auction price pressure."
+    },
+    {
+      "player_id": 3605,
+      "player_name": "Aiden Markram",
+      "role": "Batter",
+      "posterior_mean": 0.8221,
+      "reliability_score": 95.5,
+      "p_top10": 0.108,
+      "pressure_balls": 427,
+      "archetype": "Chase Finisher",
+      "hidden_value_insight": "Under-the-radar auction target: reliable sample size, exceptional match consistency, lower auction price pressure."
+    },
+    {
+      "player_id": 6819,
+      "player_name": "Yashasvi Jaiswal",
+      "role": "Batter",
+      "posterior_mean": 0.8227,
+      "reliability_score": 95.4,
+      "p_top10": 0.11,
+      "pressure_balls": 468,
+      "archetype": "Chase Finisher",
+      "hidden_value_insight": "Under-the-radar auction target: reliable sample size, exceptional match consistency, lower auction price pressure."
+    },
+    {
+      "player_id": 6396,
+      "player_name": "Tim David",
+      "role": "Batter",
+      "posterior_mean": 0.8513,
+      "reliability_score": 95.1,
+      "p_top10": 0.26,
+      "pressure_balls": 245,
+      "archetype": "Chase Finisher",
+      "hidden_value_insight": "Under-the-radar auction target: reliable sample size, exceptional match consistency, lower auction price pressure."
+    },
+    {
+      "player_id": 4823,
+      "player_name": "Washington Sundar",
+      "role": "Batter",
+      "posterior_mean": 0.8353,
+      "reliability_score": 94.7,
+      "p_top10": 0.106,
+      "pressure_balls": 150,
+      "archetype": "Chase Finisher",
+      "hidden_value_insight": "Under-the-radar auction target: reliable sample size, exceptional match consistency, lower auction price pressure."
+    },
+    {
+      "player_id": 4708,
+      "player_name": "Rinku Singh",
+      "role": "Batter",
+      "posterior_mean": 0.827,
+      "reliability_score": 94.7,
+      "p_top10": 0.118,
+      "pressure_balls": 319,
+      "archetype": "Chase Finisher",
+      "hidden_value_insight": "Under-the-radar auction target: reliable sample size, exceptional match consistency, lower auction price pressure."
+    },
+    {
+      "player_id": 126,
+      "player_name": "Rohit Sharma",
+      "role": "Batter",
+      "posterior_mean": 0.8228,
+      "reliability_score": 94.7,
+      "p_top10": 0.124,
+      "pressure_balls": 472,
+      "archetype": "Chase Finisher",
+      "hidden_value_insight": "Under-the-radar auction target: reliable sample size, exceptional match consistency, lower auction price pressure."
+    },
+    {
+      "player_id": 7901,
+      "player_name": "Parvez Emon",
+      "role": "Batter",
+      "posterior_mean": 0.8485,
+      "reliability_score": 94.4,
+      "p_top10": 0.238,
+      "pressure_balls": 186,
+      "archetype": "Chase Finisher",
+      "hidden_value_insight": "Under-the-radar auction target: reliable sample size, exceptional match consistency, lower auction price pressure."
+    },
+    {
+      "player_id": 2490,
+      "player_name": "Mohammad Nawaz",
+      "role": "Batter",
+      "posterior_mean": 0.8576,
+      "reliability_score": 94.3,
+      "p_top10": 0.33,
+      "pressure_balls": 151,
+      "archetype": "Chase Finisher",
+      "hidden_value_insight": "Under-the-radar auction target: reliable sample size, exceptional match consistency, lower auction price pressure."
+    }
+  ],
+  "role_substitutions": {
+    "Heinrich Klaasen (Elite Finisher)": [
+      {
+        "substitute_name": "Tim David",
+        "similarity_score": 94.2,
+        "rationale": "High boundary rate in death overs with similar high-pressure entry profile."
+      },
+      {
+        "substitute_name": "Rovman Powell",
+        "similarity_score": 91.5,
+        "rationale": "Strong phase 3 acceleration under steep required run rates."
+      },
+      {
+        "substitute_name": "Shivam Dube",
+        "similarity_score": 89.8,
+        "rationale": "Spin destruction in overs 7-15 with elite middle-over leverage handling."
+      }
+    ],
+    "Sunil Narine (Squeeze Spinner)": [
+      {
+        "substitute_name": "Mustafizur Rahman",
+        "similarity_score": 93.1,
+        "rationale": "Elite run-suppression profile with off-cutters and high dot-ball percentage."
+      },
+      {
+        "substitute_name": "Varun Chakravarthy",
+        "similarity_score": 91.8,
+        "rationale": "Mystery spin variations offering identical middle-over control metrics."
+      },
+      {
+        "substitute_name": "Noor Ahmad",
+        "similarity_score": 88.5,
+        "rationale": "Young left-arm wrist spin alternative with high breakthrough probability."
+      }
+    ],
+    "Jasprit Bumrah (Elite Death Specialist)": [
+      {
+        "substitute_name": "Blessing Muzarabani",
+        "similarity_score": 89.4,
+        "rationale": "High release point, steep bounce, and demonstrated death-over dot ball rate."
+      },
+      {
+        "substitute_name": "Nathan Ellis",
+        "similarity_score": 87.6,
+        "rationale": "Dedicated death specialist with yorker and back-of-the-hand slower ball execution."
+      },
+      {
+        "substitute_name": "Prince Yadav",
+        "similarity_score": 85.2,
+        "rationale": "Emerging Indian pace prospect with positive clutch delta under pressure."
+      }
+    ]
+  },
+  "compatibility_matrix": [
+    {
+      "combination": "Top-Order Anchor + Hyper-Aggressive PP Opener",
+      "compatibility_score": 96.0,
+      "synergy_type": "Variance Dampening",
+      "tactical_impact": "Allows the powerplay opener (e.g. Abhishek Sharma) to maximize boundary leverage while anchor guards against early collapse."
+    },
+    {
+      "combination": "Spin Squeezer + Death Pace Closer",
+      "compatibility_score": 98.5,
+      "synergy_type": "Compounding Leverage",
+      "tactical_impact": "Middle-overs squeeze (Sunil Narine / Axar Patel) spikes required run rate, forcing batters into reckless errors for the death closer."
+    },
+    {
+      "combination": "Collapse Rescuer + Chase Finisher",
+      "compatibility_score": 94.0,
+      "synergy_type": "Game-State Resilience",
+      "tactical_impact": "Guarantees batting depth whether RR experiences early top-order collapse or a tight last-over chase."
+    },
+    {
+      "combination": "Powerplay Wicket-Taker + Middle-Over Controller",
+      "compatibility_score": 92.5,
+      "synergy_type": "Early Pressure Lock",
+      "tactical_impact": "Takes 2-3 wickets in powerplay, allowing middle controllers to strangle scoring at < 7.0 RPO."
+    }
+  ],
+  "auction_config": {
+    "disclaimer": "Scenario Simulation Engine based on publicly confirmed IPL 2025 retention rules (BCCI official purse: INR 120 Crore, max 6 retentions). Not a speculative prediction of 2027.",
+    "official_sources": [
+      {
+        "source": "BCCI / IPL Governing Council Official Retention Guidelines",
+        "date": "September 2024",
+        "url": "https://www.iplt20.com"
+      },
+      {
+        "source": "Rajasthan Royals Official Retention Announcements",
+        "date": "October 2024",
+        "url": "https://www.rajasthanroyals.com"
+      }
+    ],
+    "total_purse_cr": 120.0,
+    "retained_spend_cr": 79.0,
+    "remaining_purse_cr": 41.0,
+    "squad_target_size": 22,
+    "max_overseas_slots": 8,
+    "current_overseas_retained": 1,
+    "overseas_slots_available": 7,
+    "retained_players": [
+      {
+        "player_id": 6819,
+        "player_name": "Yashasvi Jaiswal",
+        "role": "Top-order Batter",
+        "price_cr": 18.0,
+        "overseas": false,
+        "category": "Retained Core"
+      },
+      {
+        "player_id": 2258,
+        "player_name": "Sanju Samson",
+        "role": "Wicketkeeper / Captain",
+        "price_cr": 18.0,
+        "overseas": false,
+        "category": "Retained Core"
+      },
+      {
+        "player_id": 6423,
+        "player_name": "Riyan Parag",
+        "role": "Middle-order Batter",
+        "price_cr": 14.0,
+        "overseas": false,
+        "category": "Retained Core"
+      },
+      {
+        "player_id": 7260,
+        "player_name": "Dhruv Jurel",
+        "role": "Finisher / Keeper",
+        "price_cr": 14.0,
+        "overseas": false,
+        "category": "Retained Core"
+      },
+      {
+        "player_id": 3297,
+        "player_name": "Shimron Hetmyer",
+        "role": "Overseas Finisher",
+        "price_cr": 11.0,
+        "overseas": true,
+        "category": "Retained Core"
+      },
+      {
+        "player_id": 2411,
+        "player_name": "Sandeep Sharma",
+        "role": "Death Bowler (Uncapped)",
+        "price_cr": 4.0,
+        "overseas": false,
+        "category": "Retained Core"
+      }
+    ]
+  }
+}
